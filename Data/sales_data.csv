@@ -1,0 +1,1001 @@
+﻿DocEntry,DocNum,DocDate,CustomerCode,CustomerName,ItemCode,ItemName,Region,Quantity,UnitPrice,Discount,SalesAmount,CostAmount
+1137,50137,2025-04-27,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,South,16,640.0,10,9216.0,6335.04
+1211,50211,2026-08-27,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,North,13,510.0,10,5967.0,4483.41
+1940,50940,2025-12-20,C1001,Northstar Supplies,I1005,A4 Label Pack,North,2,18.75,5,35.62,24.05
+1733,50733,2025-05-04,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,East,23,48.9,0,1124.7,622.17
+1806,50806,2026-12-08,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,Central,18,510.0,5,8721.0,5018.57
+1549,50549,2025-11-07,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,West,23,18.75,0,431.25,350.42
+1389,50389,2026-12-30,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,East,12,220.0,0,2640.0,1517.24
+1003,50003,2026-12-20,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,South,15,220.0,10,2970.0,2282.58
+1612,50612,2026-01-23,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,North,15,175.0,20,2100.0,1609.32
+1885,50885,2026-02-03,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,North,25,32.4,10,729.0,539.77
+1611,50611,2025-11-25,C1004,Summit Valley Traders,I1006,Security Camera Kit,East,2,330.0,5,627.0,438.04
+1762,50762,2026-03-17,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,South,1,32.4,10,29.16,17.52
+1884,50884,2025-10-15,C1001,Northstar Supplies,I1006,Security Camera Kit,West,21,330.0,5,6583.5,4635.87
+1320,50320,2025-04-02,C1010,Aster Business Group,I1004,Thermal Receipt Printer,Central,24,175.0,0,4200.0,3345.6
+1228,50228,2026-01-21,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,Central,3,95.5,15,243.53,167.38
+1529,50529,2025-07-30,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,Central,24,220.0,10,4752.0,3461.17
+1153,50153,2025-03-22,C1010,Aster Business Group,I1007,Portable Inventory Scanner,Central,22,220.0,5,4598.0,3146.73
+1478,50478,2025-02-23,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,Central,2,175.0,15,297.5,169.16
+1134,50134,2025-02-22,C1004,Summit Valley Traders,I1005,A4 Label Pack,Central,5,18.75,10,84.38,56.39
+1018,50018,2025-01-12,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,25,510.0,10,11475.0,6656.87
+1645,50645,2025-06-13,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,Central,13,510.0,0,6630.0,4271.97
+1735,50735,2025-09-23,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,East,8,510.0,10,3672.0,2486.91
+1729,50729,2026-07-09,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,East,20,48.9,10,880.2,601.12
+1000,50000,2026-10-17,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,East,8,285.0,5,2166.0,1272.9
+1293,50293,2026-03-18,C1003,Blue Orchard Retail,I1005,A4 Label Pack,East,25,18.75,15,398.44,258.51
+1450,50450,2025-01-02,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,North,5,48.9,5,232.27,160.32
+1723,50723,2026-01-27,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,East,14,175.0,10,2205.0,1520.25
+1745,50745,2025-10-19,C1006,Cedar & Pine Market,I1006,Security Camera Kit,Central,16,330.0,20,4224.0,3337.81
+1977,50977,2025-05-25,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,East,18,95.5,5,1633.05,1091.59
+1218,50218,2025-11-14,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,North,2,48.9,10,88.02,68.18
+1234,50234,2025-09-01,C1008,Harborview Commerce,I1010,Industrial Printer Paper,East,25,32.4,20,648.0,397.34
+1405,50405,2026-11-06,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,West,3,220.0,20,528.0,431.63
+1261,50261,2026-03-31,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,North,24,48.9,10,1056.24,756.28
+1156,50156,2025-12-20,C1010,Aster Business Group,I1005,A4 Label Pack,West,23,18.75,10,388.12,261.34
+1886,50886,2025-11-19,C1001,Northstar Supplies,I1005,A4 Label Pack,West,3,18.75,20,45.0,35.41
+1412,50412,2025-10-30,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,North,24,640.0,5,14592.0,9397.96
+1344,50344,2026-02-07,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,South,1,95.5,0,95.5,77.76
+1288,50288,2025-05-25,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,East,13,285.0,15,3149.25,1943.19
+1158,50158,2026-01-03,C1010,Aster Business Group,I1005,A4 Label Pack,East,1,18.75,15,15.94,9.95
+1131,50131,2026-02-15,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,West,3,285.0,10,769.5,475.66
+1964,50964,2025-10-24,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,Central,2,95.5,15,162.35,118.26
+1748,50748,2025-03-15,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,East,8,95.5,10,687.6,437.01
+1666,50666,2026-07-17,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,North,10,510.0,0,5100.0,3150.2
+1206,50206,2026-03-17,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,West,18,95.5,5,1633.05,1118.75
+1536,50536,2026-08-01,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,North,3,95.5,10,257.85,198.08
+1802,50802,2026-02-27,C1007,Brightline Distributors,I1006,Security Camera Kit,Central,8,330.0,5,2508.0,1633.38
+1740,50740,2025-01-10,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,West,5,220.0,10,990.0,754.42
+1081,50081,2025-08-25,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,South,3,95.5,15,243.53,160.74
+1101,50101,2025-09-07,C1008,Harborview Commerce,I1010,Industrial Printer Paper,Central,22,32.4,15,605.88,388.26
+1231,50231,2025-04-14,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,Central,2,510.0,10,918.0,722.12
+1336,50336,2025-06-03,C1003,Blue Orchard Retail,I1006,Security Camera Kit,Central,15,330.0,0,4950.0,3631.71
+1095,50095,2026-01-20,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,North,19,175.0,5,3158.75,1824.22
+1076,50076,2025-09-13,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,South,15,48.9,10,660.15,532.42
+1643,50643,2026-10-03,C1010,Aster Business Group,I1005,A4 Label Pack,West,19,18.75,10,320.62,182.65
+1171,50171,2026-01-15,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,Central,24,220.0,5,5016.0,3957.93
+1932,50932,2025-10-29,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,North,23,95.5,10,1976.85,1475.29
+1347,50347,2026-11-08,C1007,Brightline Distributors,I1010,Industrial Printer Paper,North,8,32.4,5,246.24,139.91
+1047,50047,2026-01-14,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,West,18,95.5,10,1547.1,1106.41
+1563,50563,2026-04-23,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,Central,13,510.0,0,6630.0,3659.65
+1781,50781,2026-10-03,C1001,Northstar Supplies,I1001,Ergonomic Desk Chair,East,21,285.0,5,5685.75,4203.81
+1897,50897,2026-09-20,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,West,2,510.0,5,969.0,540.54
+1907,50907,2026-02-28,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,South,18,32.4,5,554.04,450.41
+1332,50332,2025-08-15,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,West,5,95.5,20,382.0,287.22
+1281,50281,2026-10-02,C1010,Aster Business Group,I1006,Security Camera Kit,Central,2,330.0,0,660.0,377.47
+1128,50128,2025-06-29,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,West,9,510.0,5,4360.5,3572.01
+1255,50255,2026-07-11,C1008,Harborview Commerce,I1005,A4 Label Pack,,25,18.75,5,445.31,279.32
+1036,50036,2025-08-31,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,West,16,220.0,5,3344.0,2619.88
+1615,50615,2025-01-01,C1002,Evergreen Office Hub,I1010,Industrial Printer Paper,Central,21,32.4,10,612.36,483.97
+1448,50448,2026-01-05,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,East,22,640.0,5,13376.0,7543.83
+1447,50447,2026-03-15,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,East,6,95.5,10,515.7,296.63
+1316,50316,2026-08-24,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,North,22,175.0,5,3657.5,2641.61
+1360,50360,2025-12-07,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,South,7,285.0,0,1995.0,1499.56
+1358,50358,2025-07-15,C1001,Northstar Supplies,I1005,A4 Label Pack,West,22,18.75,0,412.5,324.17
+1038,50038,2026-04-11,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,Central,22,220.0,20,3872.0,2291.43
+1629,50629,2025-10-25,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,South,17,95.5,10,1461.15,1083.87
+1716,50716,2025-12-28,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,Central,7,220.0,0,1540.0,1153.41
+1215,50215,2026-10-06,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,Central,25,48.9,20,978.0,717.76
+1557,50557,2026-05-01,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,East,12,510.0,5,5814.0,4512.63
+1981,50981,2025-07-31,C1003,Blue Orchard Retail,I1005,A4 Label Pack,Central,15,18.75,15,239.06,146.93
+1026,50026,2026-06-14,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,South,8,640.0,0,5120.0,3283.37
+1712,50712,2026-02-15,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,East,23,510.0,0,11730.0,9446.68
+1062,50062,2025-04-29,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,Central,9,95.5,0,859.5,497.88
+1401,50401,2025-10-26,C1008,Harborview Commerce,I1010,Industrial Printer Paper,South,11,32.4,15,302.94,189.54
+1654,50654,2025-03-15,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,West,23,285.0,10,5899.5,3305.07
+1525,50525,2025-03-17,C1001,Northstar Supplies,I1005,A4 Label Pack,North,11,18.75,10,185.62,149.79
+1608,50608,2026-11-17,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,Central,23,510.0,0,11730.0,7822.37
+1260,50260,2025-10-30,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,Central,23,48.9,15,956.0,568.81
+1176,50176,2025-12-08,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,Central,7,95.5,0,668.5,517.45
+1318,50318,2025-05-21,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,South,14,510.0,20,5712.0,3877.94
+1222,50222,2025-12-18,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,South,2,510.0,5,969.0,718.09
+1953,50953,2026-11-15,C1006,Cedar & Pine Market,I1005,A4 Label Pack,South,25,18.75,0,468.75,292.91
+1368,50368,2025-12-27,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,Central,16,95.5,5,1451.6,1157.74
+1290,50290,2026-06-12,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,East,16,48.9,0,782.4,449.34
+1104,50104,2025-07-15,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,West,16,175.0,5,2660.0,1959.0
+1773,50773,2025-01-13,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,West,25,175.0,20,3500.0,2158.57
+1858,50858,2026-06-08,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,West,18,95.5,15,1461.15,820.95
+1811,50811,2026-08-14,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,North,25,640.0,10,14400.0,9272.75
+1136,50136,2025-11-15,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,Central,14,285.0,0,3990.0,2436.57
+1672,50672,2026-04-19,C1008,Harborview Commerce,I1006,Security Camera Kit,East,16,330.0,0,5280.0,3154.58
+1970,50970,2026-07-04,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,South,3,32.4,0,97.2,72.76
+1581,50581,2026-01-18,C1001,Northstar Supplies,I1006,Security Camera Kit,Central,7,330.0,0,2310.0,1692.59
+1404,50404,2025-03-12,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,South,21,48.9,10,924.21,568.71
+1868,50868,2026-08-16,C1006,Cedar & Pine Market,I1001,Ergonomic Desk Chair,North,25,285.0,10,6412.5,4085.8
+1767,50767,2025-10-06,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,South,11,48.9,0,537.9,317.94
+1603,50603,2026-10-27,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,South,23,640.0,0,14720.0,11997.15
+1362,50362,2025-10-17,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,Central,21,48.9,10,924.21,585.28
+1876,50876,2025-08-01,C1010,Aster Business Group,I1007,Portable Inventory Scanner,West,2,220.0,10,396.0,255.18
+1162,50162,2025-04-03,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,West,6,330.0,5,1881.0,1101.67
+1791,50791,2026-06-20,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,South,6,285.0,0,1710.0,1033.8
+1752,50752,2026-02-11,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,North,16,640.0,0,10240.0,5704.89
+1386,50386,2025-12-01,C1001,Northstar Supplies,I1005,A4 Label Pack,West,16,18.75,5,285.0,184.13
+1010,50010,2025-12-30,C1004,Summit Valley Traders,I1005,A4 Label Pack,North,20,18.75,5,356.25,247.32
+1949,50949,2025-02-04,C1001,Northstar Supplies,I1010,Industrial Printer Paper,North,2,32.4,5,61.56,49.66
+1792,50792,2026-05-13,C1004,Summit Valley Traders,I1002,Adjustable Standing Desk,North,19,640.0,15,10336.0,7520.87
+1682,50682,2026-01-05,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,West,2,48.9,0,97.8,79.68
+1172,50172,2026-11-02,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,Central,14,48.9,10,616.14,344.32
+1630,50630,2025-12-27,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,Central,19,48.9,15,789.74,578.13
+1198,50198,2026-10-11,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,Central,7,640.0,15,3808.0,2526.05
+1084,50084,2025-11-02,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,Central,24,220.0,5,5016.0,3420.02
+1898,50898,2026-11-23,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,West,2,640.0,0,1280.0,851.39
+1860,50860,2026-12-31,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,East,10,220.0,20,1760.0,1105.23
+1838,50838,2025-05-15,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,Central,18,95.5,5,1633.05,1278.51
+1479,50479,2026-04-22,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,East,3,18.75,20,45.0,24.85
+1982,50982,2025-06-28,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,Central,6,285.0,20,1368.0,978.47
+1609,50609,2025-09-12,C1008,Harborview Commerce,I1006,Security Camera Kit,West,5,330.0,0,1650.0,912.69
+1568,50568,2025-10-30,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,West,13,220.0,0,2860.0,2023.21
+1558,50558,2025-09-22,C1002,Evergreen Office Hub,I1005,A4 Label Pack,North,13,18.75,0,243.75,144.78
+1952,50952,2026-04-24,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,East,25,48.9,15,1039.12,765.73
+1667,50667,2025-07-22,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,East,12,48.9,5,557.46,407.64
+1562,50562,2026-12-28,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,West,12,220.0,20,2112.0,1305.3
+1254,50254,2025-07-26,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,North,11,175.0,10,1732.5,1193.96
+1917,50917,2025-03-05,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,North,1,510.0,10,459.0,266.04
+1011,50011,2025-09-08,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,West,9,48.9,5,418.09,307.23
+1968,50968,2026-04-06,C1001,Northstar Supplies,I1001,Ergonomic Desk Chair,East,2,285.0,10,513.0,391.27
+1015,50015,2026-02-13,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,South,17,175.0,20,2380.0,1367.42
+1331,50331,2026-12-04,C1009,Golden Maple Stores,I1005,A4 Label Pack,North,21,18.75,10,354.38,230.08
+1377,50377,2025-03-24,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,West,13,640.0,15,7072.0,4944.95
+1800,50800,2025-06-20,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,West,17,510.0,10,7803.0,5676.94
+1794,50794,2025-03-14,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,West,3,175.0,20,420.0,321.84
+1920,50920,2026-05-02,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,Central,13,175.0,10,2047.5,1590.48
+1894,50894,2026-03-28,C1002,Evergreen Office Hub,I1005,A4 Label Pack,South,6,18.75,10,101.25,58.82
+1681,50681,2025-09-28,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,North,22,175.0,5,3657.5,2523.05
+1338,50338,2026-06-10,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,Central,2,48.9,20,78.24,57.24
+1304,50304,2026-10-07,C1010,Aster Business Group,I1007,Portable Inventory Scanner,South,22,220.0,5,4598.0,2568.09
+1370,50370,2026-02-27,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,North,23,175.0,5,3823.75,2112.5
+1143,50143,2025-07-13,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,West,8,32.4,15,220.32,123.77
+1277,50277,2025-02-26,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,South,10,510.0,5,4845.0,2876.63
+1120,50120,2026-02-23,C1008,Harborview Commerce,I1010,Industrial Printer Paper,West,10,32.4,0,324.0,198.45
+1146,50146,2025-05-28,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,North,16,95.5,10,1375.2,882.07
+1177,50177,2026-07-22,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,South,8,32.4,10,233.28,177.08
+1509,50509,2025-11-22,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,North,23,32.4,10,670.68,540.46
+1540,50540,2026-04-05,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,South,7,95.5,5,635.07,356.61
+1280,50280,2025-04-06,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,Central,19,95.5,5,1723.77,1027.75
+1028,50028,2026-10-09,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,North,2,175.0,10,315.0,179.28
+1499,50499,2026-08-11,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,West,1,220.0,15,187.0,137.35
+1458,50458,2026-10-23,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,Central,20,175.0,10,3150.0,2395.01
+1417,50417,2026-04-19,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,South,6,220.0,15,1122.0,736.94
+1978,50978,2026-08-19,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,North,21,95.5,15,1704.67,1295.5
+1924,50924,2026-03-11,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,West,12,48.9,5,557.46,334.57
+1487,50487,2025-05-14,C1004,Summit Valley Traders,I1005,A4 Label Pack,East,11,18.75,15,175.31,129.59
+1913,50913,2025-05-23,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,South,22,285.0,5,5956.5,4004.57
+1239,50239,2025-10-07,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,South,14,510.0,0,7140.0,5751.5
+1910,50910,2026-11-17,C1002,Evergreen Office Hub,I1010,Industrial Printer Paper,West,4,32.4,20,103.68,66.13
+1201,50201,2025-02-20,C1002,Evergreen Office Hub,I1005,A4 Label Pack,West,22,18.75,15,350.62,238.82
+1431,50431,2026-04-14,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,Central,17,48.9,0,831.3,585.76
+1596,50596,2025-01-03,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,North,19,640.0,20,9728.0,5742.14
+1117,50117,2026-01-25,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,East,19,48.9,15,789.74,499.47
+1665,50665,2026-09-24,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,North,6,175.0,0,1050.0,818.87
+1408,50408,2025-12-30,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,North,19,32.4,15,523.26,424.38
+1080,50080,2025-08-29,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,East,18,330.0,0,5940.0,3488.92
+1795,50795,2025-03-04,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,West,12,510.0,0,6120.0,4726.99
+1319,50319,2025-07-24,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,East,21,330.0,0,6930.0,5510.34
+1843,50843,2026-09-19,C1010,Aster Business Group,I1005,A4 Label Pack,Central,19,18.75,5,338.44,240.64
+1110,50110,2026-08-27,C1009,Golden Maple Stores,I1010,Industrial Printer Paper,East,4,32.4,5,123.12,77.56
+1397,50397,2025-09-10,C1008,Harborview Commerce,I1010,Industrial Printer Paper,Central,7,32.4,20,181.44,105.03
+1619,50619,2025-12-30,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,Central,12,510.0,0,6120.0,3441.64
+1471,50471,2025-05-10,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,North,11,640.0,15,5984.0,3730.63
+1616,50616,2026-07-30,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,East,12,48.9,0,586.8,452.12
+1317,50317,2025-02-23,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,East,23,220.0,20,4048.0,2336.29
+1440,50440,2026-12-30,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,West,16,175.0,5,2660.0,1877.71
+1371,50371,2026-06-02,C1008,Harborview Commerce,I1006,Security Camera Kit,North,20,330.0,20,5280.0,3843.88
+1727,50727,2025-09-05,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,South,7,175.0,5,1163.75,902.85
+1761,50761,2026-04-26,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,West,25,285.0,20,5700.0,3596.1
+1535,50535,2025-02-15,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,West,9,48.9,5,418.09,324.44
+1901,50901,2026-12-17,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,West,10,640.0,20,5120.0,3466.48
+1941,50941,2026-05-03,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,Central,8,48.9,15,332.52,244.25
+1966,50966,2026-03-25,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,North,7,95.5,0,668.5,497.58
+1602,50602,2026-02-14,C1008,Harborview Commerce,I1005,A4 Label Pack,West,23,18.75,20,345.0,264.26
+1126,50126,2026-03-19,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,East,1,32.4,0,32.4,19.82
+1133,50133,2025-07-12,C1009,Golden Maple Stores,I1006,Security Camera Kit,Central,25,330.0,20,6600.0,4744.48
+1169,50169,2026-04-21,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,North,5,220.0,0,1100.0,886.04
+1019,50019,2026-03-22,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,North,24,48.9,10,1056.24,858.1
+1819,50819,2026-10-30,C1010,Aster Business Group,I1004,Thermal Receipt Printer,Central,20,175.0,5,3325.0,2046.29
+1356,50356,2025-03-01,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,West,18,220.0,5,3762.0,2463.63
+1477,50477,2025-11-24,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,Central,12,640.0,0,7680.0,5265.03
+1077,50077,2026-03-30,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,West,18,510.0,20,7344.0,5818.26
+1366,50366,2025-07-20,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,West,19,175.0,5,3158.75,2163.15
+1420,50420,2026-07-04,C1003,Blue Orchard Retail,I1006,Security Camera Kit,East,7,330.0,20,1848.0,1073.26
+1960,50960,2026-08-12,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,West,16,510.0,15,6936.0,4571.22
+1520,50520,2025-03-21,C1004,Summit Valley Traders,I1006,Security Camera Kit,East,6,330.0,0,1980.0,1528.26
+1097,50097,2026-11-09,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,Central,21,640.0,10,12096.0,6694.12
+1863,50863,2026-08-26,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,West,15,48.9,0,733.5,522.49
+1388,50388,2026-09-26,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,North,3,175.0,10,472.5,279.55
+1173,50173,2026-01-15,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,West,8,48.9,10,352.08,203.09
+1402,50402,2026-02-07,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,Central,7,640.0,5,4256.0,3124.17
+1017,50017,2026-01-30,C1007,Brightline Distributors,I1010,Industrial Printer Paper,West,17,32.4,10,495.72,402.62
+1013,50013,2026-08-04,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,West,13,175.0,20,1820.0,1071.21
+1442,50442,2025-10-12,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,West,11,48.9,0,537.9,422.04
+1600,50600,2025-02-16,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,South,11,95.5,,945.45,748.34
+1322,50322,2025-10-24,C1001,Northstar Supplies,I1001,Ergonomic Desk Chair,East,19,285.0,0,5415.0,4335.7
+1674,50674,2026-10-04,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,North,17,640.0,0,10880.0,8371.22
+1323,50323,2025-12-10,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,Central,17,48.9,20,665.04,525.45
+1929,50929,2026-09-17,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,West,21,175.0,0,3675.0,2700.02
+1241,50241,2026-01-18,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,North,12,220.0,5,2508.0,1398.49
+1736,50736,2026-09-20,C1006,Cedar & Pine Market,I1006,Security Camera Kit,South,16,330.0,15,4488.0,2723.51
+1373,50373,2025-10-09,C1009,Golden Maple Stores,I1005,A4 Label Pack,North,17,18.75,15,270.94,207.99
+1501,50501,2025-06-02,C1001,Northstar Supplies,I1010,Industrial Printer Paper,Central,20,32.4,5,615.6,446.17
+1472,50472,2025-03-07,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,North,16,32.4,20,414.72,285.29
+1730,50730,2026-08-12,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,South,25,48.9,10,1100.25,723.33
+1734,50734,2025-08-04,C1007,Brightline Distributors,I1010,Industrial Printer Paper,North,11,32.4,10,320.76,229.49
+1037,50037,2025-03-02,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,North,13,220.0,10,2574.0,2059.61
+1984,50984,2026-06-27,C1002,Evergreen Office Hub,I1010,Industrial Printer Paper,East,25,32.4,5,769.5,519.67
+1918,50918,2025-10-16,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,West,23,175.0,15,3421.25,2459.22
+1793,50793,2026-06-23,C1010,Aster Business Group,I1010,Industrial Printer Paper,East,2,32.4,10,58.32,35.55
+1413,50413,2025-12-18,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,Central,16,175.0,10,2520.0,1709.98
+1349,50349,2025-02-15,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,South,18,48.9,5,836.19,630.22
+1658,50658,2026-08-23,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,East,17,640.0,0,10880.0,6835.42
+1121,50121,2026-12-25,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,North,22,48.9,5,1022.01,817.05
+1521,50521,2026-11-18,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,North,9,48.9,5,418.09,258.12
+1348,50348,2026-09-01,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,Central,22,48.9,0,1075.8,662.78
+1656,50656,2025-08-22,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,West,15,220.0,15,2805.0,1870.7
+1827,50827,2026-09-30,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,West,19,285.0,0,5415.0,3351.74
+1259,50259,2025-07-04,C1009,Golden Maple Stores,I1005,A4 Label Pack,East,4,18.75,0,75.0,47.89
+1692,50692,2026-06-14,C1007,Brightline Distributors,I1010,Industrial Printer Paper,Central,21,32.4,0,680.4,535.61
+1326,50326,2026-08-05,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,Central,21,95.5,15,1704.67,1318.2
+1573,50573,2025-12-06,C1006,Cedar & Pine Market,I1005,A4 Label Pack,Central,10,18.75,20,150.0,116.97
+1274,50274,2026-02-12,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,West,25,510.0,15,10837.5,8369.82
+1196,50196,2026-11-05,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,South,9,285.0,10,2308.5,1844.06
+1467,50467,2026-10-12,C1002,Evergreen Office Hub,I1005,A4 Label Pack,West,24,18.75,5,427.5,241.81
+1195,50195,2026-03-16,C1009,Golden Maple Stores,I1010,Industrial Printer Paper,Central,22,32.4,0,712.8,509.24
+1560,50560,2026-02-24,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,North,16,285.0,5,4332.0,3139.79
+1518,50518,2025-01-02,C1010,Aster Business Group,I1007,Portable Inventory Scanner,Central,2,220.0,5,418.0,297.89
+1457,50457,2026-08-27,C1007,Brightline Distributors,I1006,Security Camera Kit,West,11,330.0,5,3448.5,2127.39
+1108,50108,2025-09-15,C1004,Summit Valley Traders,I1002,Adjustable Standing Desk,South,11,640.0,0,7040.0,5284.07
+1622,50622,2025-04-21,C1007,Brightline Distributors,I1001,Ergonomic Desk Chair,Central,4,285.0,20,912.0,614.23
+1406,50406,2026-05-06,C1010,Aster Business Group,I1007,Portable Inventory Scanner,Central,17,220.0,15,3179.0,2215.08
+1031,50031,2025-04-10,C1007,Brightline Distributors,I1006,Security Camera Kit,West,14,330.0,20,3696.0,2894.84
+1103,50103,2025-12-15,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,East,18,32.4,0,583.2,402.11
+1216,50216,2026-08-02,C1010,Aster Business Group,I1006,Security Camera Kit,East,5,330.0,20,1320.0,750.34
+1867,50867,2025-07-02,C1003,Blue Orchard Retail,I1005,A4 Label Pack,Central,22,18.75,5,391.88,317.78
+1051,50051,2025-09-15,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,West,9,640.0,0,5760.0,3173.51
+1330,50330,2026-01-04,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,North,15,285.0,10,3847.5,2282.04
+1939,50939,2026-02-27,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,West,24,175.0,5,3990.0,2421.66
+1249,50249,2026-01-05,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,Central,17,510.0,0,8670.0,5682.51
+1675,50675,2026-08-16,C1007,Brightline Distributors,I1010,Industrial Printer Paper,South,2,32.4,10,58.32,40.63
+1439,50439,2026-02-26,C1001,Northstar Supplies,I1005,A4 Label Pack,South,23,18.75,5,409.69,252.95
+1086,50086,2026-02-19,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,South,20,48.9,0,978.0,777.38
+1541,50541,2025-03-22,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,South,20,175.0,10,3150.0,2004.45
+1205,50205,2025-05-21,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,East,4,18.75,0,75.0,51.32
+1264,50264,2025-03-10,C1004,Summit Valley Traders,I1006,Security Camera Kit,East,13,330.0,0,4290.0,3060.38
+1697,50697,2026-09-13,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,West,20,95.5,0,1910.0,1503.16
+1852,50852,2026-03-27,C1007,Brightline Distributors,I1005,A4 Label Pack,East,15,18.75,5,267.19,177.43
+1530,50530,2025-11-01,C1004,Summit Valley Traders,I1002,Adjustable Standing Desk,North,13,640.0,20,6656.0,3936.82
+1224,50224,2025-10-17,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,East,22,220.0,0,4840.0,3693.36
+1202,50202,2026-03-29,C1007,Brightline Distributors,I1005,A4 Label Pack,South,25,18.75,0,468.75,301.5
+1979,50979,2025-01-17,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,North,1,640.0,5,608.0,486.43
+1251,50251,2025-03-11,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,North,25,175.0,10,3937.5,2307.46
+1961,50961,2025-03-13,C1009,Golden Maple Stores,I1004,Thermal Receipt Printer,North,13,175.0,20,1820.0,1060.56
+1091,50091,2025-03-12,C1001,Northstar Supplies,I1001,Ergonomic Desk Chair,South,7,285.0,0,1995.0,1431.93
+1640,50640,2025-06-27,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,West,2,640.0,15,1088.0,680.39
+1528,50528,2026-11-01,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,West,6,32.4,0,194.4,112.23
+1637,50637,2025-02-25,C1001,Northstar Supplies,I1005,A4 Label Pack,South,20,18.75,20,300.0,232.23
+1625,50625,2025-06-27,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,West,22,640.0,10,12672.0,8694.38
+1219,50219,2025-03-20,C1002,Evergreen Office Hub,I1010,Industrial Printer Paper,Central,17,32.4,15,468.18,315.99
+1983,50983,2025-04-01,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,West,1,330.0,5,313.5,188.67
+1958,50958,2026-08-09,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,North,16,48.9,5,743.28,539.82
+1678,50678,2026-05-30,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,Central,22,175.0,5,3657.5,2759.38
+1590,50590,2026-01-25,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,16,510.0,5,7752.0,4693.71
+1803,50803,2026-07-18,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,West,15,330.0,15,4207.5,2314.35
+1951,50951,2026-10-26,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,North,23,95.5,5,2086.67,1290.4
+1145,50145,2026-08-28,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,West,4,640.0,20,2048.0,1134.89
+1197,50197,2025-12-26,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,South,19,95.5,15,1542.33,877.26
+1399,50399,2025-12-04,C1008,Harborview Commerce,I1006,Security Camera Kit,West,21,330.0,5,6583.5,4154.96
+1710,50710,2026-10-14,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,South,16,640.0,15,8704.0,4994.34
+1556,50556,2025-05-07,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,East,16,175.0,20,2240.0,1339.4
+1923,50923,2026-03-02,C1008,Harborview Commerce,I1010,Industrial Printer Paper,West,20,32.4,5,615.6,414.11
+1020,50020,2025-07-02,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,East,21,640.0,5,12768.0,7549.29
+1879,50879,2025-04-27,C1006,Cedar & Pine Market,I1006,Security Camera Kit,West,24,330.0,0,7920.0,6135.24
+1585,50585,2026-12-05,C1003,Blue Orchard Retail,I1006,Security Camera Kit,West,12,330.0,5,3762.0,2236.58
+1675,50675,2026-08-16,C1007,Brightline Distributors,I1010,Industrial Printer Paper,South,2,32.4,10,58.32,40.63
+1873,50873,2026-08-12,C1010,Aster Business Group,I1006,Security Camera Kit,South,20,330.0,20,5280.0,3644.89
+1809,50809,2025-08-11,C1002,Evergreen Office Hub,I1006,Security Camera Kit,West,6,330.0,20,1584.0,1224.34
+1706,50706,2026-11-28,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,West,18,175.0,20,2520.0,1507.6
+1870,50870,2025-05-05,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,Central,14,330.0,5,4389.0,3238.53
+1238,50238,2026-07-22,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,North,10,510.0,0,5100.0,3855.81
+1345,50345,2026-04-20,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,Central,13,220.0,5,2717.0,1675.92
+1900,50900,2025-07-22,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,West,19,640.0,5,11552.0,6643.41
+1835,50835,2025-01-31,C1009,Golden Maple Stores,I1005,A4 Label Pack,South,5,18.75,10,84.38,66.85
+1208,50208,2026-04-16,C1002,Evergreen Office Hub,I1006,Security Camera Kit,Central,14,330.0,15,3927.0,2912.12
+1488,50488,2025-12-01,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,East,8,48.9,0,391.2,314.82
+1632,50632,2025-05-29,C1001,Northstar Supplies,I1001,Ergonomic Desk Chair,South,9,285.0,5,2436.75,1987.3
+1329,50329,2026-04-03,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,East,19,330.0,0,6270.0,3891.28
+1638,50638,2026-10-11,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,Central,24,32.4,5,738.72,561.1
+1194,50194,2025-04-21,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,East,4,510.0,10,1836.0,1294.39
+1181,50181,2025-03-07,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,East,17,48.9,0,831.3,558.67
+1831,50831,2026-05-12,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,North,6,510.0,5,2907.0,1991.81
+1054,50054,2025-06-01,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,North,10,95.5,10,859.5,681.35
+1598,50598,2025-10-31,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,North,4,48.9,5,185.82,146.06
+1801,50801,2026-07-01,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,East,11,48.9,10,484.11,376.69
+1301,50301,2025-11-03,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,East,11,285.0,0,3135.0,2553.68
+1187,50187,2026-12-20,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,South,14,510.0,20,5712.0,4511.25
+1494,50494,2025-06-28,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,West,18,220.0,5,3762.0,2165.32
+1461,50461,2026-10-16,C1010,Aster Business Group,I1002,Adjustable Standing Desk,Central,1,640.0,10,576.0,462.04
+1109,50109,2026-12-08,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,South,24,175.0,20,3360.0,2098.84
+1636,50636,2025-02-18,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,West,22,220.0,10,4356.0,3531.74
+1577,50577,2025-07-04,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,East,21,48.9,5,975.55,619.11
+1275,50275,2025-03-17,C1003,Blue Orchard Retail,I1006,Security Camera Kit,North,15,330.0,20,3960.0,2905.17
+1087,50087,2026-08-30,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,North,21,285.0,15,5087.25,2984.38
+1703,50703,2025-01-06,C1001,Northstar Supplies,I1010,Industrial Printer Paper,Central,4,32.4,0,129.6,84.4
+1098,50098,2026-03-07,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,West,12,640.0,20,6144.0,4552.54
+1492,50492,2026-12-15,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,South,11,285.0,5,2978.25,1711.38
+1270,50270,2026-04-01,C1002,Evergreen Office Hub,I1006,Security Camera Kit,East,23,330.0,0,7590.0,5301.61
+1007,50007,2026-01-23,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,21,510.0,10,9639.0,6804.03
+1756,50756,2025-11-30,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,Central,9,48.9,20,352.08,206.49
+1050,50050,2026-09-12,C1004,Summit Valley Traders,I1006,Security Camera Kit,South,22,330.0,10,6534.0,4485.33
+1506,50506,2025-10-15,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,Central,12,48.9,5,557.46,453.2
+1567,50567,2026-09-07,C1007,Brightline Distributors,,Security Camera Kit,South,24,330.0,0,7920.0,5757.51
+1258,50258,2026-06-16,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,West,3,640.0,15,1632.0,1163.07
+1123,50123,2025-09-30,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,North,6,640.0,10,3456.0,2456.05
+1670,50670,2026-01-09,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,South,1,220.0,10,198.0,122.06
+1256,50256,2025-02-18,C1006,Cedar & Pine Market,I1005,A4 Label Pack,North,12,18.75,15,191.25,151.12
+1812,50812,2026-03-21,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,South,24,640.0,0,15360.0,11076.86
+1498,50498,2025-04-05,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,North,15,640.0,0,9600.0,5715.43
+1570,50570,2026-11-19,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,East,6,510.0,5,2907.0,1829.44
+1746,50746,2026-01-26,C1010,Aster Business Group,I1005,A4 Label Pack,West,21,18.75,5,374.06,293.42
+1553,50553,2026-12-28,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,South,25,220.0,0,5500.0,3283.0
+1480,50480,2025-07-25,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,East,24,32.4,5,738.72,498.83
+1046,50046,2025-08-07,C1009,Golden Maple Stores,I1005,A4 Label Pack,South,12,18.75,0,225.0,177.17
+1383,50383,2025-09-04,C1010,Aster Business Group,I1007,Portable Inventory Scanner,Central,11,220.0,15,2057.0,1551.01
+1538,50538,2026-03-05,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,Central,8,48.9,20,312.96,197.38
+1595,50595,2025-02-10,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,South,23,48.9,20,899.76,575.18
+1102,50102,2026-05-22,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,West,7,95.5,10,601.65,460.51
+1704,50704,2025-07-30,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,East,4,220.0,5,836.0,555.97
+1105,50105,2026-10-24,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,North,3,48.9,10,132.03,80.52
+1628,50628,2026-07-15,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,South,7,510.0,5,3391.5,2436.88
+1063,50063,2026-03-21,C1006,Cedar & Pine Market,I1006,Security Camera Kit,West,20,330.0,0,6600.0,4316.42
+1856,50856,2025-04-03,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,South,23,330.0,0,7590.0,4361.38
+1865,50865,2025-06-01,C1001,Northstar Supplies,I1006,Security Camera Kit,North,5,330.0,0,1650.0,1204.65
+1341,50341,2025-03-12,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,East,14,285.0,5,3790.5,2871.77
+1441,50441,2025-10-03,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,West,3,220.0,0,660.0,434.79
+1799,50799,2026-10-16,C1010,Aster Business Group,I1006,Security Camera Kit,West,23,330.0,15,6451.5,5086.12
+1782,50782,2025-04-20,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,South,11,48.9,10,484.11,371.55
+1644,50644,2026-12-26,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,South,6,510.0,0,3060.0,2332.61
+1928,50928,2025-03-23,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,East,15,510.0,0,7650.0,5288.49
+1967,50967,2026-08-31,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,West,3,48.9,10,132.03,90.43
+1030,50030,2026-08-08,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,South,16,48.9,15,665.04,399.96
+1798,50798,2026-06-23,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,South,18,32.4,15,495.72,372.51
+1757,50757,2026-12-16,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,Central,20,95.5,20,1528.0,1100.74
+1337,50337,2026-08-21,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,Central,15,640.0,0,9600.0,6455.3
+1830,50830,2025-01-20,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,South,13,220.0,0,2860.0,2270.97
+1744,50744,2026-02-26,C1002,Evergreen Office Hub,I1006,Security Camera Kit,Central,7,330.0,5,2194.5,1787.27
+1848,50848,2026-03-26,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,East,15,48.9,5,696.82,463.69
+1732,50732,2025-02-03,C1009,Golden Maple Stores,I1006,Security Camera Kit,West,22,330.0,5,6897.0,4644.74
+1676,50676,2026-07-07,C1008,Harborview Commerce,I1003,Wireless Barcode Scanner,East,13,95.5,5,1179.42,932.55
+1247,50247,2026-08-12,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,East,14,95.5,0,1337.0,957.29
+1009,50009,2025-08-27,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,East,15,220.0,10,2970.0,1763.93
+1754,50754,2026-02-04,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,South,24,175.0,10,3780.0,2531.29
+1576,50576,2025-06-04,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,East,14,175.0,20,1960.0,1153.79
+1393,50393,2025-01-13,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,West,25,220.0,0,5500.0,4101.39
+1217,50217,2026-03-29,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,Central,2,18.75,10,33.75,23.19
+1040,50040,2025-02-28,C1001,Northstar Supplies,I1010,Industrial Printer Paper,West,17,32.4,5,523.26,295.83
+1066,50066,2026-11-11,C1002,Evergreen Office Hub,I1005,A4 Label Pack,Central,10,18.75,15,159.38,101.7
+1107,50107,2025-12-19,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,East,12,510.0,20,4896.0,3050.93
+1691,50691,2025-02-10,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,North,6,95.5,10,515.7,412.08
+1522,50522,2025-03-11,C1006,Cedar & Pine Market,I1005,A4 Label Pack,North,24,18.75,0,450.0,253.35
+1759,50759,2026-05-09,C1009,Golden Maple Stores,I1004,Thermal Receipt Printer,North,15,175.0,10,2362.5,1532.7
+1769,50769,2026-03-25,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,North,5,175.0,0,875.0,597.86
+1974,50974,2026-09-23,C1004,Summit Valley Traders,I1002,Adjustable Standing Desk,South,14,640.0,10,8064.0,6202.11
+1493,50493,2025-09-12,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,Central,2,220.0,10,396.0,245.62
+1065,50065,2026-07-06,C1004,Summit Valley Traders,I1006,Security Camera Kit,West,3,330.0,10,891.0,639.96
+1814,50814,2026-08-02,C1003,Blue Orchard Retail,I1006,Security Camera Kit,Central,23,330.0,5,7210.5,4264.03
+1060,50060,2025-08-22,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,South,13,285.0,10,3334.5,2084.81
+1504,50504,2026-01-03,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,West,12,510.0,10,5508.0,3606.99
+1878,50878,2025-03-11,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,Central,18,18.75,10,303.75,229.97
+1155,50155,2026-11-14,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,East,22,48.9,5,1022.01,582.49
+1363,50363,2026-01-04,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,West,4,48.9,20,156.48,118.24
+1213,50213,2025-07-18,C1006,Cedar & Pine Market,I1006,Security Camera Kit,South,8,330.0,0,2640.0,1556.39
+1669,50669,2026-04-07,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,East,23,32.4,5,707.94,497.47
+1267,50267,2025-04-27,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,West,17,95.5,15,1379.97,1099.36
+1305,50305,2026-12-19,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,North,15,175.0,10,2362.5,1566.5
+1226,50226,2026-11-04,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,East,3,95.5,5,272.18,217.07
+1071,50071,2025-10-18,C1009,Golden Maple Stores,I1010,Industrial Printer Paper,East,3,32.4,5,92.34,67.56
+1954,50954,2025-03-05,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,East,2,220.0,10,396.0,319.97
+1410,50410,2026-06-16,C1009,Golden Maple Stores,I1010,Industrial Printer Paper,Central,8,32.4,20,207.36,134.99
+1620,50620,2025-06-18,C1008,Harborview Commerce,I1003,Wireless Barcode Scanner,West,4,95.5,10,343.8,245.79
+1178,50178,2026-09-03,C1001,Northstar Supplies,I1005,A4 Label Pack,South,5,18.75,10,84.38,64.6
+1245,50245,2025-10-23,C1004,Summit Valley Traders,I1005,A4 Label Pack,North,2,18.75,5,35.62,23.63
+1655,50655,2025-03-17,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,East,18,95.5,0,1719.0,1212.31
+1731,50731,2026-08-14,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,Central,14,285.0,20,3192.0,2565.43
+1059,50059,2025-02-09,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,South,15,175.0,10,2362.5,1494.05
+1460,50460,2025-10-30,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,West,13,175.0,0,2275.0,1399.33
+1891,50891,2026-06-19,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,East,2,285.0,0,570.0,364.79
+1213,50213,2025-07-18,C1006,Cedar & Pine Market,I1006,Security Camera Kit,South,8,330.0,0,2640.0,1556.39
+1058,50058,2026-02-26,C1004,Summit Valley Traders,I1005,A4 Label Pack,South,23,18.75,0,431.25,281.73
+1387,50387,2026-01-20,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,Central,22,95.5,15,1785.85,1023.54
+1565,50565,2025-04-21,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,East,9,640.0,10,5184.0,4057.01
+1850,50850,2026-04-08,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,South,17,285.0,15,4118.25,3358.99
+1364,50364,2025-11-24,C1004,Summit Valley Traders,I1006,Security Camera Kit,East,14,330.0,0,4620.0,3242.69
+1272,50272,2025-07-25,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,West,1,175.0,10,157.5,110.18
+1269,50269,2026-05-18,C1004,Summit Valley Traders,I1002,Adjustable Standing Desk,South,3,640.0,20,1536.0,916.4
+1893,50893,2025-08-03,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,South,10,175.0,10,1575.0,1092.6
+1314,50314,2025-03-22,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,East,24,48.9,20,938.88,570.63
+1286,50286,2025-11-23,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,South,25,220.0,10,4950.0,3410.77
+1766,50766,2025-03-12,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,East,4,95.5,20,305.6,219.05
+1096,50096,2025-11-05,C1010,Aster Business Group,I1002,Adjustable Standing Desk,Central,2,640.0,10,1152.0,799.31
+1779,50779,2025-02-13,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,Central,5,48.9,10,220.05,166.82
+1054,50054,2025-06-01,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,North,10,95.5,10,859.5,681.35
+1079,50079,2026-06-18,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,East,15,175.0,0,2625.0,1949.47
+1715,50715,2026-01-04,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,South,3,285.0,10,769.5,585.21
+1780,50780,2025-09-12,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,North,22,48.9,10,968.22,775.86
+1547,50547,2026-02-17,C1003,Blue Orchard Retail,,Industrial Printer Paper,Central,22,32.4,15,605.88,339.58
+1895,50895,2026-09-30,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,North,7,510.0,10,3213.0,2243.73
+1639,50639,2025-07-18,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,South,22,48.9,,1075.8,646.0
+1248,50248,2025-09-04,C1010,Aster Business Group,I1007,Portable Inventory Scanner,South,22,220.0,0,4840.0,3346.09
+1398,50398,2025-11-08,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,East,20,220.0,15,3740.0,2868.96
+1887,50887,2026-01-16,C1008,Harborview Commerce,I1005,A4 Label Pack,South,17,18.75,10,286.88,171.34
+1144,50144,2026-04-30,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,South,16,220.0,0,3520.0,2055.98
+1265,50265,2026-11-27,C1008,Harborview Commerce,I1006,Security Camera Kit,East,15,330.0,0,4950.0,3489.55
+1070,50070,2026-03-29,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,West,24,510.0,5,11628.0,8463.9
+1677,50677,2026-08-27,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,West,17,95.5,0,1623.5,1066.85
+1073,50073,2026-09-18,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,West,21,48.9,5,975.55,725.76
+1828,50828,2025-03-03,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,Central,9,175.0,0,1575.0,1063.97
+1976,50976,2025-08-07,C1001,Northstar Supplies,I1010,Industrial Printer Paper,South,11,32.4,0,356.4,207.64
+1688,50688,2026-09-09,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,West,11,175.0,0,1925.0,1309.02
+1839,50839,2025-11-13,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,West,25,95.5,5,2268.12,1649.34
+1049,50049,2025-05-18,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,North,24,640.0,5,14592.0,9098.61
+1514,50514,2026-06-23,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,East,23,640.0,15,12512.0,8861.3
+1728,50728,2025-12-31,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,North,3,640.0,20,1536.0,1099.37
+1357,50357,2025-09-19,C1004,Summit Valley Traders,I1006,Security Camera Kit,North,15,330.0,10,4455.0,2561.47
+1443,50443,2025-04-06,C1008,Harborview Commerce,I1006,Security Camera Kit,North,18,330.0,15,5049.0,3073.9
+1138,50138,2025-10-07,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,West,8,48.9,20,312.96,218.71
+1725,50725,2025-12-17,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,South,16,510.0,10,7344.0,4740.22
+1409,50409,2025-12-06,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,North,4,640.0,10,2304.0,1405.3
+1350,50350,2025-02-27,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,East,8,510.0,10,3672.0,2592.13
+1614,50614,2026-11-01,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,West,14,640.0,0,8960.0,6275.81
+1423,50423,2026-12-24,C1005,Silverbrook Wholesale,,Industrial Printer Paper,Central,3,32.4,5,92.34,58.6
+1975,50975,2026-11-26,C1007,Brightline Distributors,I1006,Security Camera Kit,North,22,330.0,5,6897.0,4392.21
+1935,50935,2026-06-02,C1002,Evergreen Office Hub,I1005,A4 Label Pack,East,5,18.75,10,84.38,52.68
+1650,50650,2025-10-17,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,East,17,510.0,20,6936.0,4726.45
+1278,50278,2026-12-28,C1004,Summit Valley Traders,I1006,Security Camera Kit,Central,10,330.0,0,3300.0,2038.29
+1586,50586,2026-02-18,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,South,24,175.0,5,3990.0,2422.02
+1385,50385,2025-03-19,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,Central,20,32.4,15,550.8,447.03
+1783,50783,2026-03-26,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,West,12,285.0,5,3249.0,2006.87
+1796,50796,2025-09-30,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,North,10,285.0,0,2850.0,2294.37
+1510,50510,2026-08-01,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,South,16,32.4,10,466.56,278.72
+1093,50093,2025-09-20,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,Central,20,95.5,0,1910.0,1451.61
+1846,50846,2025-06-17,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,North,14,175.0,0,2450.0,1959.68
+1905,50905,2026-09-11,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,Central,4,95.5,15,324.7,250.26
+1099,50099,2026-03-22,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,East,20,510.0,20,8160.0,5512.21
+1263,50263,2026-11-27,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,South,20,285.0,20,4560.0,2550.84
+1039,50039,2025-10-31,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,Central,24,285.0,0,6840.0,5143.36
+1621,50621,2025-07-12,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,South,15,220.0,5,3135.0,2330.98
+1271,50271,2025-10-25,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,South,12,95.5,5,1088.7,634.46
+1149,50149,2026-12-02,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,North,14,175.0,0,2450.0,1850.48
+1623,50623,2026-08-27,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,West,1,95.5,0,95.5,66.79
+1820,50820,2025-09-30,C1007,Brightline Distributors,I1006,Security Camera Kit,Central,3,330.0,0,990.0,724.06
+1526,50526,2025-03-17,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,West,6,95.5,0,573.0,399.78
+1659,50659,2026-12-04,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,North,10,32.4,20,259.2,169.25
+1610,50610,2025-06-10,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,West,6,48.9,0,293.4,220.9
+1785,50785,2025-07-11,C1009,Golden Maple Stores,I1006,Security Camera Kit,East,24,330.0,20,6336.0,3955.8
+1184,50184,2026-03-31,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,East,20,640.0,5,12160.0,6903.65
+1943,50943,2026-04-05,C1007,Brightline Distributors,I1006,Security Camera Kit,Central,22,330.0,0,7260.0,4183.85
+1915,50915,2025-11-21,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,East,14,32.4,10,408.24,333.69
+1617,50617,2026-04-11,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,Central,20,510.0,20,8160.0,6066.94
+1930,50930,2026-07-07,C1010,Aster Business Group,I1005,A4 Label Pack,Central,2,18.75,10,33.75,23.44
+1069,50069,2025-01-01,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,South,14,18.75,10,236.25,159.6
+1354,50354,2025-11-23,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,South,10,220.0,15,1870.0,1121.34
+1449,50449,2026-10-03,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,West,21,175.0,0,3675.0,2719.49
+1236,50236,2025-10-16,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,Central,14,510.0,5,6783.0,5226.71
+1180,50180,2025-01-17,C1003,Blue Orchard Retail,I1005,A4 Label Pack,North,5,18.75,15,79.69,55.15
+1074,50074,2026-01-29,C1008,Harborview Commerce,I1007,Portable Inventory Scanner,South,5,220.0,0,1100.0,870.12
+1512,50512,2026-05-05,C1001,Northstar Supplies,I1006,Security Camera Kit,Central,7,330.0,5,2194.5,1408.88
+1531,50531,2026-01-05,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,North,10,220.0,20,1760.0,1062.89
+1083,50083,2026-08-22,C1001,Northstar Supplies,I1010,Industrial Printer Paper,West,16,32.4,0,518.4,417.07
+1679,50679,2025-05-24,C1008,Harborview Commerce,I1003,Wireless Barcode Scanner,South,19,95.5,5,1723.77,1290.58
+1432,50432,2025-10-02,C1009,Golden Maple Stores,I1006,Security Camera Kit,Central,25,330.0,0,8250.0,6230.41
+1008,50008,2026-12-23,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,South,25,285.0,10,6412.5,5232.66
+1517,50517,2026-08-27,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,East,24,220.0,10,4752.0,2776.99
+1772,50772,2025-03-15,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,South,7,48.9,10,308.07,237.42
+1262,50262,2026-03-22,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,North,22,285.0,15,5329.5,3454.02
+1191,50191,2026-07-24,C1001,Northstar Supplies,I1010,Industrial Printer Paper,Central,18,32.4,10,524.88,383.64
+1914,50914,2025-10-26,C1007,Brightline Distributors,I1010,Industrial Printer Paper,Central,15,32.4,5,461.7,279.57
+1418,50418,2026-09-21,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,Central,14,48.9,15,581.91,320.75
+1702,50702,2025-08-27,C1002,Evergreen Office Hub,I1005,A4 Label Pack,Central,18,18.75,15,286.88,177.75
+1649,50649,2026-11-30,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,North,13,220.0,10,2574.0,1791.15
+1683,50683,2025-11-28,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,24,510.0,10,11016.0,7779.84
+1321,50321,2025-06-29,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,North,13,95.5,20,993.2,596.22
+1132,50132,2025-04-29,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,North,22,510.0,20,8976.0,5938.31
+1871,50871,2026-09-19,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,Central,24,640.0,0,15360.0,10453.85
+1837,50837,2026-08-10,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,East,20,220.0,10,3960.0,2658.25
+1289,50289,2025-06-13,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,East,7,32.4,5,215.46,147.49
+1845,50845,2026-09-12,C1008,Harborview Commerce,I1006,Security Camera Kit,South,13,330.0,20,3432.0,2326.69
+1297,50297,2025-12-14,C1009,Golden Maple Stores,I1006,Security Camera Kit,South,7,330.0,15,1963.5,1345.04
+1185,50185,2025-10-09,C1010,Aster Business Group,I1010,Industrial Printer Paper,Central,23,32.4,10,670.68,437.85
+1569,50569,2026-08-09,C1004,Summit Valley Traders,I1006,Security Camera Kit,South,22,330.0,20,5808.0,4615.98
+1306,50306,2026-02-27,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,Central,25,220.0,20,4400.0,3456.91
+1881,50881,2026-05-09,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,Central,11,48.9,20,430.32,327.76
+1938,50938,2025-02-03,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,South,20,640.0,5,12160.0,9438.06
+1874,50874,2026-10-10,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,South,20,48.9,5,929.1,688.76
+1763,50763,2026-07-29,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,South,6,220.0,15,1122.0,868.06
+1391,50391,2026-03-18,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,Central,17,510.0,15,7369.5,4258.75
+1122,50122,2026-10-03,C1010,Aster Business Group,I1004,Thermal Receipt Printer,West,4,175.0,5,665.0,482.03
+1973,50973,2025-06-24,C1010,Aster Business Group,I1002,Adjustable Standing Desk,North,4,640.0,20,2048.0,1455.4
+1250,50250,2026-04-27,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,East,9,220.0,0,1980.0,1279.9
+1503,50503,2025-05-21,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,Central,8,175.0,0,1400.0,1143.99
+1718,50718,2025-10-11,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,South,15,32.4,15,413.1,291.33
+1864,50864,2025-01-07,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,East,20,510.0,5,9690.0,5457.49
+1294,50294,2026-02-15,C1001,Northstar Supplies,I1010,Industrial Printer Paper,Central,7,32.4,10,204.12,142.76
+1127,50127,2026-11-22,C1010,Aster Business Group,I1010,Industrial Printer Paper,North,25,32.4,10,729.0,514.37
+1483,50483,2025-01-02,C1007,Brightline Distributors,I1005,A4 Label Pack,North,7,18.75,5,124.69,82.71
+1307,50307,2025-03-05,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,South,18,510.0,10,8262.0,6770.65
+1268,50268,2025-05-01,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,West,7,18.75,10,118.12,87.1
+1651,50651,2025-10-31,C1004,Summit Valley Traders,I1006,Security Camera Kit,Central,3,330.0,0,990.0,589.24
+1002,50002,2025-08-12,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,Central,1,510.0,5,484.5,360.14
+1027,50027,2026-08-26,C1009,Golden Maple Stores,I1004,Thermal Receipt Printer,Central,8,175.0,0,1400.0,796.84
+1229,50229,2025-01-19,C1006,Cedar & Pine Market,I1005,A4 Label Pack,South,7,18.75,10,118.12,95.19
+1818,50818,2026-12-16,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,West,18,95.5,5,1633.05,1113.29
+1505,50505,2025-07-04,C1001,Northstar Supplies,I1006,Security Camera Kit,Central,8,330.0,0,2640.0,2090.5
+1673,50673,2026-09-14,C1002,Evergreen Office Hub,I1005,A4 Label Pack,South,18,18.75,5,320.62,199.13
+1309,50309,2025-12-17,C1009,Golden Maple Stores,I1006,Security Camera Kit,East,20,330.0,20,5280.0,3178.09
+1043,50043,2026-03-06,C1010,Aster Business Group,I1010,Industrial Printer Paper,Central,11,32.4,10,320.76,194.11
+1579,50579,2025-06-12,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,South,20,640.0,15,10880.0,7844.93
+1613,50613,2026-04-04,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,West,11,48.9,0,537.9,438.27
+1390,50390,2025-11-12,C1008,Harborview Commerce,I1006,Security Camera Kit,East,4,330.0,5,1254.0,719.26
+1190,50190,2025-03-29,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,North,24,220.0,10,4752.0,3655.13
+1945,50945,2025-10-01,C1002,Evergreen Office Hub,I1005,A4 Label Pack,Central,13,18.75,20,195.0,147.96
+1140,50140,2025-10-10,C1007,Brightline Distributors,I1006,Security Camera Kit,Central,9,330.0,0,2970.0,1860.31
+1880,50880,2025-07-18,C1006,Cedar & Pine Market,I1006,Security Camera Kit,West,16,330.0,0,5280.0,3824.44
+1652,50652,2026-07-05,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,North,7,285.0,5,1895.25,1485.0
+1789,50789,2026-11-06,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,South,17,220.0,20,2992.0,2264.19
+1279,50279,2026-10-13,C1009,Golden Maple Stores,I1005,A4 Label Pack,South,21,18.75,10,354.38,253.7
+1419,50419,2025-08-08,C1004,Summit Valley Traders,I1005,A4 Label Pack,North,19,18.75,0,356.25,272.84
+1006,50006,2026-09-11,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,West,18,285.0,0,5130.0,4169.36
+1090,50090,2025-03-25,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,Central,2,285.0,10,513.0,313.21
+1485,50485,2026-06-17,C1007,Brightline Distributors,I1006,Security Camera Kit,West,24,330.0,0,7920.0,5597.92
+1724,50724,2025-01-10,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,East,3,175.0,15,446.25,326.61
+1509,50509,2025-11-22,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,North,23,32.4,10,670.68,540.46
+1537,50537,2026-02-28,C1010,Aster Business Group,I1004,Thermal Receipt Printer,Central,2,175.0,15,297.5,229.36
+1486,50486,2026-06-02,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,North,19,220.0,0,4180.0,2789.92
+1310,50310,2025-09-10,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,East,8,510.0,10,3672.0,2784.17
+1851,50851,2025-02-10,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,Central,25,220.0,0,5500.0,3306.93
+1147,50147,2026-12-11,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,East,22,640.0,15,11968.0,9665.57
+1946,50946,2025-09-05,C1010,Aster Business Group,I1004,Thermal Receipt Printer,Central,11,175.0,5,1828.75,1160.49
+1604,50604,2025-06-13,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,Central,16,220.0,20,2816.0,1686.62
+1424,50424,2025-09-02,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,South,12,640.0,5,7296.0,5019.08
+1434,50434,2025-02-03,C1008,Harborview Commerce,I1005,A4 Label Pack,East,3,18.75,20,45.0,35.26
+1167,50167,2026-10-16,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,South,16,640.0,0,10240.0,7344.92
+1980,50980,2026-12-25,C1010,Aster Business Group,I1005,A4 Label Pack,West,23,18.75,20,345.0,254.24
+1453,50453,2026-01-12,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,West,25,95.5,5,2268.12,1640.36
+1425,50425,2026-03-05,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,Central,13,95.5,15,1055.27,633.32
+1888,50888,2026-01-19,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,North,15,175.0,0,2625.0,2010.06
+1220,50220,2026-07-22,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,Central,21,48.9,5,975.55,621.24
+1583,50583,2026-05-31,C1010,Aster Business Group,I1005,A4 Label Pack,South,3,18.75,0,56.25,35.47
+1823,50823,2026-03-28,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,South,22,175.0,10,3465.0,2051.69
+1601,50601,2026-09-29,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,East,11,640.0,5,6688.0,3883.95
+1359,50359,2025-07-12,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,South,16,510.0,5,7752.0,6083.44
+1741,50741,2025-11-04,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,Central,2,510.0,15,867.0,500.02
+1687,50687,2025-03-20,C1009,Golden Maple Stores,I1005,A4 Label Pack,South,5,18.75,5,89.06,52.77
+1849,50849,2025-02-12,C1010,Aster Business Group,I1007,Portable Inventory Scanner,East,13,220.0,0,2860.0,1975.05
+1657,50657,2025-01-18,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,Central,1,640.0,0,640.0,482.63
+1395,50395,2025-10-03,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,West,5,18.75,0,93.75,55.79
+1810,50810,2026-12-08,C1010,Aster Business Group,I1002,Adjustable Standing Desk,Central,21,640.0,10,12096.0,6774.85
+1437,50437,2025-03-02,C1010,Aster Business Group,I1006,Security Camera Kit,Central,9,330.0,5,2821.5,1798.39
+1634,50634,2026-07-09,C1001,Northstar Supplies,I1006,Security Camera Kit,West,4,330.0,5,1254.0,941.07
+1407,50407,2026-01-04,C1009,Golden Maple Stores,I1010,Industrial Printer Paper,North,4,32.4,5,123.12,89.58
+1369,50369,2026-07-10,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,North,3,510.0,0,1530.0,1157.25
+1057,50057,2025-07-01,C1007,Brightline Distributors,I1001,Ergonomic Desk Chair,South,24,285.0,10,6156.0,4686.22
+1523,50523,2026-03-25,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,West,16,95.5,15,1298.8,837.51
+1325,50325,2026-04-15,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,North,24,95.5,10,2062.8,1574.96
+1502,50502,2026-05-26,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,West,2,510.0,0,1020.0,638.05
+1684,50684,2026-08-07,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,West,12,220.0,0,2640.0,1820.28
+1854,50854,2026-05-28,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,Central,23,95.5,5,2086.67,1369.12
+1524,50524,2026-01-20,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,Central,21,48.9,5,975.55,579.4
+1768,50768,2026-07-02,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,North,10,95.5,10,859.5,501.74
+1821,50821,2026-03-10,C1006,Cedar & Pine Market,I1006,Security Camera Kit,South,11,330.0,10,3267.0,2320.7
+1551,50551,2026-03-03,C1010,Aster Business Group,I1002,Adjustable Standing Desk,South,15,640.0,5,9120.0,7265.24
+1844,50844,2025-08-25,C1001,Northstar Supplies,I1006,Security Camera Kit,North,23,330.0,20,6072.0,3559.43
+1705,50705,2026-08-23,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,Central,14,18.75,10,236.25,168.97
+1200,50200,2026-08-05,C1010,Aster Business Group,I1002,Adjustable Standing Desk,North,5,640.0,5,3040.0,2291.24
+1284,50284,2026-12-03,C1007,Brightline Distributors,I1005,A4 Label Pack,West,3,18.75,0,56.25,33.34
+1869,50869,2026-01-24,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,Central,3,220.0,10,594.0,402.21
+1925,50925,2026-09-12,C1001,Northstar Supplies,I1010,Industrial Printer Paper,West,24,32.4,5,738.72,548.33
+1199,50199,2025-12-16,C1003,Blue Orchard Retail,I1006,Security Camera Kit,East,24,330.0,10,7128.0,5415.47
+1784,50784,2025-02-10,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,Central,10,48.9,20,391.2,235.2
+1680,50680,2026-05-11,C1006,Cedar & Pine Market,I1001,Ergonomic Desk Chair,South,25,285.0,20,5700.0,3491.66
+1094,50094,2025-06-17,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,Central,1,640.0,10,576.0,406.35
+1365,50365,2025-08-15,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,East,18,285.0,15,4360.5,2745.82
+1456,50456,2026-09-23,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,North,4,175.0,5,665.0,500.85
+1903,50903,2026-11-13,C1006,Cedar & Pine Market,I1006,Security Camera Kit,West,16,330.0,0,5280.0,2997.18
+1411,50411,2026-04-20,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,South,12,510.0,0,6120.0,4163.73
+1896,50896,2025-10-05,C1003,Blue Orchard Retail,I1005,A4 Label Pack,Central,8,18.75,5,142.5,81.12
+1315,50315,2026-07-06,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,East,5,510.0,0,2550.0,1826.39
+1807,50807,2026-04-17,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,South,9,95.5,10,773.55,611.26
+1564,50564,2026-11-10,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,Central,20,510.0,10,9180.0,5788.8
+1142,50142,2025-12-20,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,Central,13,510.0,20,5304.0,4253.12
+1774,50774,2025-02-04,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,North,17,48.9,5,789.73,535.17
+1853,50853,2026-09-20,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,South,15,510.0,20,6120.0,3515.44
+1115,50115,2026-08-14,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,South,19,95.5,10,1633.05,935.74
+1346,50346,2025-12-21,C1003,Blue Orchard Retail,I1005,A4 Label Pack,South,24,18.75,0,450.0,251.41
+1452,50452,2026-05-05,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,West,3,175.0,0,525.0,303.38
+1578,50578,2025-03-01,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,East,7,48.9,5,325.19,229.45
+1150,50150,2026-12-22,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,South,23,48.9,10,1012.23,803.63
+1866,50866,2026-09-10,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,North,2,330.0,0,660.0,437.3
+1296,50296,2026-10-01,C1010,Aster Business Group,I1002,Adjustable Standing Desk,South,4,640.0,15,2176.0,1416.06
+1699,50699,2026-07-07,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,Central,14,220.0,10,2772.0,2179.35
+1834,50834,2025-11-06,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,East,2,510.0,10,918.0,722.69
+1339,50339,2025-11-12,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,East,1,220.0,5,209.0,147.58
+1519,50519,2026-09-19,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,North,16,32.4,5,492.48,314.9
+1559,50559,2026-08-09,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,South,22,175.0,5,3657.5,2277.35
+1004,50004,2025-01-07,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,East,9,220.0,5,1881.0,1143.9
+1159,50159,2026-08-03,C1001,Northstar Supplies,I1010,Industrial Printer Paper,West,10,32.4,5,307.8,219.74
+1327,50327,2026-06-12,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,West,22,640.0,0,14080.0,8446.46
+1908,50908,2026-01-29,C1002,Evergreen Office Hub,I1006,Security Camera Kit,South,23,330.0,15,6451.5,4914.53
+1934,50934,2026-11-04,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,North,10,32.4,20,259.2,148.33
+1511,50511,2025-02-08,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,South,20,285.0,5,5415.0,3007.39
+1414,50414,2026-03-25,C1008,Harborview Commerce,I1006,Security Camera Kit,North,10,330.0,0,3300.0,2536.88
+1025,50025,2026-07-07,C1004,Summit Valley Traders,I1005,A4 Label Pack,West,22,18.75,10,371.25,248.1
+1124,50124,2026-08-06,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,North,15,48.9,10,660.15,487.8
+1308,50308,2026-05-05,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,East,6,220.0,20,1056.0,840.86
+1546,50546,2026-11-02,C1008,Harborview Commerce,I1010,Industrial Printer Paper,Central,16,32.4,0,518.4,309.22
+1166,50166,2026-07-04,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,East,22,48.9,10,968.22,685.34
+1760,50760,2025-09-24,C1003,Blue Orchard Retail,I1005,A4 Label Pack,North,1,18.75,5,17.81,11.45
+1459,50459,2026-12-09,C1001,Northstar Supplies,I1005,A4 Label Pack,South,17,18.75,5,302.81,227.69
+1742,50742,2025-06-17,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,East,16,175.0,0,2800.0,1880.09
+1662,50662,2025-01-12,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,South,4,510.0,0,2040.0,1124.77
+1352,50352,2025-10-09,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,Central,24,510.0,5,11628.0,8360.74
+1646,50646,2025-08-07,C1006,Cedar & Pine Market,I1006,Security Camera Kit,East,10,330.0,5,3135.0,2528.64
+1035,50035,2026-07-18,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,Central,1,285.0,0,285.0,228.03
+1575,50575,2025-07-19,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,West,17,640.0,10,9792.0,6477.79
+1210,50210,2026-09-25,C1008,Harborview Commerce,I1006,Security Camera Kit,North,14,330.0,0,4620.0,2844.51
+1188,50188,2026-02-28,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,West,14,48.9,0,684.6,434.3
+1378,50378,2025-02-27,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,North,16,95.5,15,1298.8,940.49
+1668,50668,2025-08-29,C1002,Evergreen Office Hub,I1005,A4 Label Pack,Central,3,18.75,5,53.44,33.98
+1451,50451,2026-04-01,C1001,Northstar Supplies,I1001,Ergonomic Desk Chair,East,4,285.0,15,969.0,714.53
+1129,50129,2026-03-23,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,West,12,640.0,15,6528.0,4177.88
+1588,50588,2025-02-08,C1007,Brightline Distributors,I1005,A4 Label Pack,Central,20,18.75,0,375.0,266.38
+1324,50324,2025-05-18,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,East,7,48.9,0,342.3,218.83
+1042,50042,2025-08-29,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,Central,8,640.0,0,5120.0,3672.23
+1119,50119,2025-09-28,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,South,6,95.5,0,573.0,339.37
+1243,50243,2026-04-29,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,West,20,48.9,,978.0,777.1
+1826,50826,2025-12-06,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,South,7,510.0,10,3213.0,2243.24
+1157,50157,2025-11-06,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,West,4,220.0,5,836.0,545.88
+1842,50842,2026-10-15,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,South,4,95.5,5,362.9,217.7
+1186,50186,2026-09-04,C1009,Golden Maple Stores,I1005,A4 Label Pack,West,17,18.75,15,270.94,156.27
+1292,50292,2025-10-16,C1008,Harborview Commerce,I1010,Industrial Printer Paper,West,10,32.4,0,324.0,252.31
+1548,50548,2025-12-06,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,West,9,285.0,10,2308.5,1282.29
+1164,50164,2026-05-09,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,North,15,330.0,0,4950.0,2910.62
+1775,50775,2026-11-29,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,South,21,330.0,0,6930.0,5204.95
+1170,50170,2025-11-08,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,North,8,640.0,5,4864.0,3185.6
+1466,50466,2025-11-14,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,South,5,510.0,10,2295.0,1504.37
+1815,50815,2026-11-21,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,Central,19,48.9,0,929.1,566.72
+1750,50750,2026-01-07,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,West,14,510.0,5,6783.0,4067.42
+1711,50711,2025-09-27,C1004,Summit Valley Traders,I1006,Security Camera Kit,North,20,330.0,0,6600.0,4921.05
+1048,50048,2026-11-01,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,Central,10,285.0,0,2850.0,2290.01
+1717,50717,2025-03-12,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,24,510.0,10,11016.0,7092.3
+1380,50380,2026-12-10,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,East,2,48.9,0,97.8,71.86
+1495,50495,2025-04-15,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,North,2,640.0,5,1216.0,711.72
+1232,50232,2026-09-25,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,West,5,32.4,5,153.9,92.16
+1266,50266,2026-06-27,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,East,21,220.0,10,4158.0,2567.13
+1906,50906,2025-04-20,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,North,10,510.0,20,4080.0,2685.54
+1313,50313,2026-02-09,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,East,2,95.5,10,171.9,138.88
+1700,50700,2026-12-16,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,South,16,220.0,15,2992.0,1928.76
+1580,50580,2026-02-18,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,West,1,48.9,0,48.9,33.94
+1311,50311,2026-12-23,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,East,16,48.9,10,704.16,493.85
+1722,50722,2026-04-15,C1008,Harborview Commerce,I1010,Industrial Printer Paper,North,16,32.4,0,518.4,321.21
+1965,50965,2025-11-03,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,East,16,640.0,0,10240.0,8079.44
+1561,50561,2026-09-08,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,East,20,175.0,10,3150.0,2338.69
+1542,50542,2025-03-10,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,Central,13,220.0,10,2574.0,2011.04
+1607,50607,2025-11-18,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,Central,24,510.0,5,11628.0,9465.56
+1739,50739,2026-07-23,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,South,5,220.0,5,1045.0,708.2
+1334,50334,2026-11-28,C1010,Aster Business Group,I1002,Adjustable Standing Desk,Central,15,640.0,10,8640.0,4934.2
+1661,50661,2026-02-05,C1009,Golden Maple Stores,I1005,A4 Label Pack,South,10,18.75,10,168.75,136.43
+1671,50671,2025-08-15,C1007,Brightline Distributors,I1005,A4 Label Pack,East,5,18.75,10,84.38,66.41
+1904,50904,2025-04-26,C1006,Cedar & Pine Market,I1008,Heavy-Duty Storage Bin,West,6,48.9,10,264.06,199.98
+1592,50592,2025-10-04,C1010,Aster Business Group,I1010,Industrial Printer Paper,South,14,32.4,0,453.6,312.13
+1889,50889,2026-05-28,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,East,16,175.0,10,2520.0,1913.67
+1786,50786,2026-09-06,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,North,17,95.5,5,1542.32,1035.41
+1695,50695,2026-06-08,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,East,15,95.5,0,1432.5,876.76
+1532,50532,2025-01-27,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,East,3,95.5,20,229.2,178.28
+1237,50237,2026-09-12,C1003,Blue Orchard Retail,I1005,A4 Label Pack,North,21,18.75,20,315.0,247.59
+1022,50022,2025-04-25,C1006,Cedar & Pine Market,I1005,A4 Label Pack,South,2,18.75,5,35.62,28.04
+1743,50743,2025-12-09,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,East,18,330.0,10,5346.0,3437.04
+1193,50193,2026-08-15,C1009,Golden Maple Stores,I1004,Thermal Receipt Printer,South,22,175.0,20,3080.0,1880.48
+1298,50298,2025-02-16,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,East,16,95.5,20,1222.4,721.48
+1021,50021,2025-06-15,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,North,20,510.0,10,9180.0,6260.06
+1701,50701,2026-12-15,C1010,Aster Business Group,I1002,Adjustable Standing Desk,West,5,640.0,10,2880.0,1955.03
+1454,50454,2026-11-25,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,Central,19,640.0,0,12160.0,8691.8
+1430,50430,2025-08-14,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,East,8,285.0,10,2052.0,1221.79
+1355,50355,2026-07-05,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,South,10,175.0,5,1662.5,1276.07
+1485,50485,2026-06-17,C1007,Brightline Distributors,I1006,Security Camera Kit,West,24,330.0,0,7920.0,5597.92
+1836,50836,2026-11-04,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,West,17,640.0,5,10336.0,6849.46
+1554,50554,2025-07-25,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,North,15,175.0,0,2625.0,2094.4
+1698,50698,2026-06-29,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,North,16,640.0,5,9728.0,7719.52
+1426,50426,2026-10-13,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,Central,6,95.5,20,458.4,287.87
+1300,50300,2026-09-24,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,East,17,32.4,20,440.64,326.67
+1023,50023,2025-03-22,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,North,25,48.9,5,1161.38,679.02
+1805,50805,2025-11-06,C1001,Northstar Supplies,I1005,A4 Label Pack,South,7,18.75,10,118.12,65.66
+1533,50533,2025-11-12,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,West,22,48.9,10,968.22,556.35
+1764,50764,2025-08-14,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,West,21,640.0,5,12768.0,8803.34
+1154,50154,2026-08-21,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,West,21,175.0,10,3307.5,2229.53
+1508,50508,2025-08-13,C1010,Aster Business Group,I1007,Portable Inventory Scanner,East,6,220.0,5,1254.0,769.79
+1151,50151,2025-02-17,C1006,Cedar & Pine Market,I1001,Ergonomic Desk Chair,East,12,285.0,10,3078.0,2050.83
+1114,50114,2025-02-22,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,North,3,48.9,15,124.69,85.13
+1282,50282,2026-10-19,C1010,Aster Business Group,I1005,A4 Label Pack,South,25,18.75,15,398.44,285.64
+1168,50168,2026-07-29,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,South,21,32.4,0,680.4,490.95
+1111,50111,2026-01-05,C1003,Blue Orchard Retail,I1005,A4 Label Pack,North,23,18.75,5,409.69,255.67
+1078,50078,2026-05-02,C1008,Harborview Commerce,I1005,A4 Label Pack,South,21,18.75,10,354.38,268.18
+1295,50295,2025-03-17,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,West,25,510.0,10,11475.0,8868.27
+1183,50183,2025-02-01,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,West,14,48.9,0,684.6,467.15
+1400,50400,2026-09-10,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,East,6,48.9,15,249.39,202.39
+1788,50788,2025-01-20,C1010,Aster Business Group,I1006,Security Camera Kit,Central,8,330.0,10,2376.0,1769.34
+1089,50089,2025-12-01,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,East,25,220.0,15,4675.0,2889.68
+1926,50926,2025-10-03,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,Central,12,510.0,0,6120.0,4982.43
+1192,50192,2026-02-25,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,North,10,220.0,10,1980.0,1276.99
+1067,50067,2026-12-15,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,South,7,510.0,15,3034.5,2213.76
+1840,50840,2026-08-02,C1003,Blue Orchard Retail,I1006,Security Camera Kit,North,18,330.0,0,5940.0,3562.32
+1689,50689,2026-05-06,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,Central,6,175.0,15,892.5,496.28
+1376,50376,2026-02-20,C1008,Harborview Commerce,I1010,Industrial Printer Paper,South,23,32.4,5,707.94,446.71
+1859,50859,2025-06-24,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,South,6,32.4,5,184.68,110.49
+1462,50462,2025-05-16,C1007,Brightline Distributors,I1010,Industrial Printer Paper,West,12,32.4,5,369.36,279.21
+1299,50299,2026-06-12,C1003,Blue Orchard Retail,I1006,Security Camera Kit,Central,11,330.0,5,3448.5,2262.55
+1545,50545,2026-07-31,C1002,Evergreen Office Hub,I1005,A4 Label Pack,Central,12,18.75,15,191.25,118.83
+1694,50694,2025-06-24,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,Central,5,220.0,5,1045.0,750.59
+1544,50544,2025-06-03,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,Central,19,32.4,0,615.6,492.31
+1822,50822,2025-01-25,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,East,20,95.5,20,1528.0,1097.5
+1861,50861,2025-07-05,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,South,1,95.5,10,85.95,47.56
+1125,50125,2025-10-06,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,West,15,510.0,0,7650.0,5442.74
+1539,50539,2026-02-09,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,Central,17,510.0,5,8236.5,4797.56
+1513,50513,2025-07-01,C1006,Cedar & Pine Market,I1001,Ergonomic Desk Chair,North,5,285.0,5,1353.75,1027.6
+1497,50497,2025-03-18,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,South,21,640.0,20,10752.0,8263.03
+1847,50847,2026-02-27,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,South,3,175.0,5,498.75,399.16
+1353,50353,2026-03-14,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,North,12,48.9,15,498.78,380.15
+1381,50381,2025-10-15,C1009,Golden Maple Stores,I1010,Industrial Printer Paper,North,6,32.4,10,174.96,96.97
+1064,50064,2026-08-14,C1004,Summit Valley Traders,I1005,A4 Label Pack,North,23,18.75,15,366.56,201.78
+1937,50937,2026-01-14,C1003,Blue Orchard Retail,I1005,A4 Label Pack,South,16,18.75,5,285.0,218.26
+1283,50283,2025-02-01,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,East,21,510.0,10,9639.0,6558.33
+1433,50433,2026-03-28,C1009,Golden Maple Stores,I1004,Thermal Receipt Printer,West,4,175.0,5,665.0,419.2
+1696,50696,2026-01-30,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,North,7,640.0,15,3808.0,2944.19
+1515,50515,2025-12-11,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,South,6,330.0,15,1683.0,1285.47
+1273,50273,2026-01-13,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,South,20,510.0,0,10200.0,5791.07
+1361,50361,2026-05-06,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,South,13,32.4,5,400.14,279.72
+1328,50328,2025-05-24,C1008,Harborview Commerce,I1006,Security Camera Kit,South,1,330.0,10,297.0,194.11
+1230,50230,2026-05-13,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,South,5,175.0,0,875.0,551.13
+1115,50115,2026-08-14,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,South,19,95.5,10,1633.05,935.74
+1719,50719,2025-09-25,C1003,Blue Orchard Retail,I1007,Portable Inventory Scanner,Central,4,220.0,0,880.0,603.55
+1594,50594,2025-07-24,C1005,Silverbrook Wholesale,I1009,Point-of-Sale Terminal,South,12,510.0,15,5202.0,3275.93
+1948,50948,2026-12-03,C1008,Harborview Commerce,I1006,Security Camera Kit,South,24,330.0,10,7128.0,4405.19
+1489,50489,2025-05-20,C1010,Aster Business Group,I1002,Adjustable Standing Desk,South,4,640.0,5,2432.0,1632.8
+1664,50664,2025-12-19,C1004,Summit Valley Traders,I1007,Portable Inventory Scanner,Central,5,220.0,5,1045.0,626.66
+1116,50116,2025-09-12,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,West,20,510.0,5,9690.0,7358.95
+1552,50552,2026-02-21,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,East,2,510.0,5,969.0,550.12
+1833,50833,2026-02-07,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,East,22,285.0,10,5643.0,3645.11
+1283,50283,2025-02-01,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,East,21,510.0,10,9639.0,6558.33
+1816,50816,2025-10-24,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,South,11,95.5,0,1050.5,712.74
+1209,50209,2026-03-04,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,West,1,640.0,10,576.0,343.53
+1726,50726,2026-08-11,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,South,16,95.5,5,1451.6,890.43
+1574,50574,2026-04-27,C1001,Northstar Supplies,I1010,Industrial Printer Paper,Central,20,32.4,0,648.0,439.02
+1068,50068,2026-01-24,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,Central,10,32.4,15,275.4,192.21
+1721,50721,2026-01-22,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,South,25,48.9,10,1100.25,890.69
+1572,50572,2025-12-10,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,East,8,175.0,10,1260.0,836.04
+1832,50832,2026-04-14,C1009,Golden Maple Stores,I1001,Ergonomic Desk Chair,North,8,285.0,10,2052.0,1313.41
+1179,50179,2025-04-23,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,North,12,95.5,5,1088.7,771.88
+1375,50375,2026-06-24,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,East,13,330.0,0,4290.0,2791.61
+1777,50777,2025-02-23,C1004,Summit Valley Traders,I1002,Adjustable Standing Desk,South,21,640.0,15,11424.0,7284.16
+1862,50862,2026-05-25,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,North,20,510.0,20,8160.0,5012.09
+1633,50633,2026-12-01,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,North,23,95.5,10,1976.85,1196.15
+1909,50909,2026-03-22,C1010,Aster Business Group,I1006,Security Camera Kit,Central,23,330.0,5,7210.5,4302.74
+1374,50374,2025-07-03,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,Central,5,640.0,5,3040.0,1829.54
+1392,50392,2025-04-02,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,North,20,510.0,10,9180.0,7189.81
+1936,50936,2025-09-21,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,Central,6,640.0,5,3648.0,2655.64
+1052,50052,2025-05-14,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,West,18,95.5,15,1461.15,1024.92
+1152,50152,2025-09-08,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,Central,22,220.0,5,4598.0,2739.93
+1690,50690,2025-02-14,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,Central,6,32.4,5,184.68,132.97
+1971,50971,2026-05-16,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,Central,2,48.9,5,92.91,68.69
+1056,50056,2026-07-28,C1007,Brightline Distributors,I1010,Industrial Printer Paper,South,8,32.4,5,246.24,200.33
+1892,50892,2025-02-17,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,1,510.0,10,459.0,331.62
+1957,50957,2026-10-21,C1002,Evergreen Office Hub,I1008,Heavy-Duty Storage Bin,East,4,48.9,0,195.6,111.43
+1635,50635,2026-07-29,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,Central,23,175.0,10,3622.5,2670.12
+1082,50082,2026-07-10,C1008,Harborview Commerce,I1007,Portable Inventory Scanner,North,7,220.0,15,1309.0,857.6
+1701,50701,2026-12-15,C1010,Aster Business Group,I1002,Adjustable Standing Desk,West,5,640.0,10,2880.0,1955.03
+1212,50212,2025-08-15,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,North,17,95.5,0,1623.5,1125.51
+1589,50589,2025-02-19,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,North,23,285.0,0,6555.0,4342.88
+1555,50555,2026-12-23,C1004,Summit Valley Traders,I1005,A4 Label Pack,East,15,18.75,15,239.06,172.5
+1627,50627,2025-10-29,C1008,Harborview Commerce,I1003,Wireless Barcode Scanner,South,14,95.5,10,1203.3,935.72
+1714,50714,2026-09-06,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,South,20,510.0,5,9690.0,7092.95
+1921,50921,2025-06-07,C1005,Silverbrook Wholesale,I1003,Wireless Barcode Scanner,South,1,95.5,0,95.5,69.24
+1770,50770,2025-12-17,C1007,Brightline Distributors,I1005,A4 Label Pack,West,12,18.75,20,180.0,132.87
+1436,50436,2026-09-17,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,Central,5,95.5,5,453.62,349.13
+1303,50303,2026-08-16,C1010,Aster Business Group,I1004,Thermal Receipt Printer,North,19,175.0,20,2660.0,1585.46
+1033,50033,2025-04-22,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,South,18,175.0,20,2520.0,1481.38
+1855,50855,2025-11-28,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,South,15,285.0,5,4061.25,3201.43
+1340,50340,2025-02-16,C1007,Brightline Distributors,I1006,Security Camera Kit,North,18,330.0,0,5940.0,4765.88
+1707,50707,2026-07-27,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,East,10,48.9,10,440.1,334.05
+1394,50394,2026-07-27,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,Central,6,32.4,15,165.24,98.44
+1969,50969,2025-02-13,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,South,21,640.0,20,10752.0,8642.72
+1642,50642,2026-12-28,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,South,11,285.0,0,3135.0,2379.12
+1001,50001,2025-04-15,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,Central,14,640.0,0,8960.0,5000.09
+1648,50648,2025-12-21,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,Central,20,175.0,5,3325.0,2689.6
+1815,50815,2026-11-21,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,Central,19,48.9,0,929.1,566.72
+1475,50475,2025-01-13,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,West,12,285.0,15,2907.0,2321.13
+1641,50641,2025-09-28,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,Central,9,95.5,0,859.5,549.44
+1379,50379,2025-12-06,C1010,Aster Business Group,I1002,Adjustable Standing Desk,Central,2,640.0,5,1216.0,738.21
+1899,50899,2025-07-03,C1010,Aster Business Group,I1010,Industrial Printer Paper,West,20,32.4,10,583.2,369.96
+1189,50189,2025-11-17,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,South,22,330.0,20,5808.0,3299.68
+1415,50415,2025-04-28,C1001,Northstar Supplies,I1006,Security Camera Kit,North,22,330.0,5,6897.0,5525.04
+1825,50825,2025-10-22,C1001,Northstar Supplies,I1006,Security Camera Kit,North,10,330.0,20,2640.0,1787.86
+1141,50141,2025-11-02,C1010,Aster Business Group,I1010,Industrial Printer Paper,West,5,32.4,20,129.6,90.13
+1790,50790,2025-06-07,C1010,Aster Business Group,I1005,A4 Label Pack,East,14,18.75,10,236.25,136.98
+1474,50474,2025-04-16,C1010,Aster Business Group,I1002,Adjustable Standing Desk,South,24,640.0,0,15360.0,8630.63
+1931,50931,2025-01-12,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,Central,16,48.9,10,704.16,467.33
+1024,50024,2026-05-02,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,East,17,95.5,15,1379.97,1118.3
+1597,50597,2025-04-03,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,North,9,640.0,5,5472.0,3684.42
+1959,50959,2025-01-01,C1001,Northstar Supplies,I1007,Portable Inventory Scanner,East,5,220.0,10,990.0,786.3
+1584,50584,2025-10-25,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,Central,17,510.0,10,7803.0,5205.3
+1470,50470,2025-06-17,C1008,Harborview Commerce,I1006,Security Camera Kit,Central,17,330.0,10,5049.0,3004.56
+1720,50720,2025-12-15,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,18,510.0,10,8262.0,6092.66
+1165,50165,2025-08-20,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,East,3,510.0,15,1300.5,720.16
+1312,50312,2025-10-08,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,Central,22,640.0,15,11968.0,9476.92
+1685,50685,2026-01-21,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,West,12,510.0,10,5508.0,3753.44
+1491,50491,2026-04-20,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,North,6,640.0,10,3456.0,2671.92
+1016,50016,2025-02-18,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,South,22,95.5,15,1785.85,1269.79
+1092,50092,2025-09-02,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,North,19,48.9,5,882.64,596.28
+1663,50663,2026-09-03,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,Central,3,510.0,10,1377.0,835.45
+1244,50244,2025-01-20,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,South,18,175.0,15,2677.5,1553.0
+1902,50902,2025-08-18,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,East,12,32.4,15,330.48,198.12
+1922,50922,2025-05-28,C1008,Harborview Commerce,I1007,Portable Inventory Scanner,South,3,220.0,5,627.0,453.58
+1135,50135,2026-12-17,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,North,21,640.0,5,12768.0,9469.28
+1223,50223,2026-03-26,C1009,Golden Maple Stores,I1009,Point-of-Sale Terminal,Central,6,510.0,10,2754.0,1791.95
+1416,50416,2025-09-07,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,Central,6,95.5,10,515.7,361.59
+1749,50749,2025-10-26,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,West,9,32.4,20,233.28,177.49
+1709,50709,2026-06-05,C1007,Brightline Distributors,I1006,Security Camera Kit,Central,20,330.0,0,6600.0,3916.44
+1012,50012,2025-02-27,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,East,13,285.0,10,3334.5,1893.57
+1771,50771,2025-02-02,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,South,2,640.0,10,1152.0,874.86
+1571,50571,2026-04-28,C1003,Blue Orchard Retail,I1005,A4 Label Pack,Central,25,18.75,5,445.31,358.77
+1085,50085,2025-10-07,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,North,13,48.9,10,572.13,418.0
+1246,50246,2026-09-30,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,North,16,640.0,0,10240.0,7379.23
+1507,50507,2025-04-13,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,East,18,175.0,0,3150.0,2382.32
+1463,50463,2025-03-16,C1001,Northstar Supplies,I1010,Industrial Printer Paper,North,1,32.4,10,29.16,17.74
+1950,50950,2026-10-16,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,North,20,640.0,5,12160.0,7922.35
+1841,50841,2025-05-30,C1001,Northstar Supplies,I1006,Security Camera Kit,West,14,330.0,10,4158.0,2784.24
+1713,50713,2025-06-29,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,,7,48.9,10,308.07,185.64
+1817,50817,2025-02-20,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,East,3,220.0,15,561.0,384.56
+1829,50829,2025-01-09,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,East,22,220.0,10,4356.0,3412.3
+1490,50490,2025-11-18,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,Central,12,640.0,5,7296.0,4903.04
+1403,50403,2026-07-18,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,South,15,48.9,10,660.15,511.25
+1543,50543,2026-06-17,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,Central,19,285.0,15,4602.75,2671.34
+1435,50435,2025-05-01,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,Central,23,175.0,10,3622.5,2834.55
+1034,50034,2025-07-07,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,South,3,48.9,20,117.36,90.15
+1516,50516,2026-05-14,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,Central,23,95.5,10,1976.85,1206.42
+1787,50787,2025-09-27,C1009,Golden Maple Stores,I1006,Security Camera Kit,West,1,330.0,15,280.5,209.84
+1751,50751,2025-01-24,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,East,24,175.0,0,4200.0,2548.79
+1481,50481,2026-08-29,C1008,Harborview Commerce,I1004,Thermal Receipt Printer,Central,25,175.0,5,4156.25,2454.9
+1041,50041,2026-06-05,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,North,20,95.5,0,1910.0,1398.71
+1045,50045,2025-03-16,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,Central,19,48.9,0,929.1,529.38
+1427,50427,2025-07-11,C1006,Cedar & Pine Market,,Heavy-Duty Storage Bin,Central,2,48.9,10,88.02,71.03
+1005,50005,2025-12-11,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,West,4,640.0,10,2304.0,1794.41
+1587,50587,2025-01-23,C1010,Aster Business Group,I1009,Point-of-Sale Terminal,South,4,510.0,,1836.0,1362.31
+1152,50152,2025-09-08,C1009,Golden Maple Stores,I1007,Portable Inventory Scanner,Central,22,220.0,5,4598.0,2739.93
+1883,50883,2025-01-20,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,East,12,32.4,0,388.8,315.63
+1227,50227,2025-11-14,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,Central,23,95.5,0,2196.5,1391.67
+1963,50963,2026-10-25,C1002,Evergreen Office Hub,I1006,Security Camera Kit,Central,11,330.0,0,3630.0,2820.94
+1444,50444,2026-03-16,C1004,Summit Valley Traders,I1008,Heavy-Duty Storage Bin,East,11,48.9,10,484.11,310.41
+1335,50335,2026-08-01,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,Central,17,285.0,5,4602.75,3243.23
+1253,50253,2026-05-06,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,North,23,95.5,20,1757.2,984.01
+1252,50252,2025-12-27,C1009,Golden Maple Stores,I1006,Security Camera Kit,South,25,330.0,20,6600.0,5377.82
+1753,50753,2026-02-11,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,North,9,640.0,5,5472.0,3134.16
+1438,50438,2026-12-22,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,Central,9,18.75,0,168.75,98.99
+1747,50747,2026-10-18,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,Central,19,220.0,15,3553.0,2768.51
+1014,50014,2025-05-23,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,Central,9,510.0,15,3901.5,3091.6
+1285,50285,2026-03-02,C1008,Harborview Commerce,I1008,Heavy-Duty Storage Bin,South,11,48.9,5,511.0,324.18
+1473,50473,2025-02-26,C1008,Harborview Commerce,I1010,Industrial Printer Paper,,12,32.4,5,369.36,228.59
+1857,50857,2026-12-25,C1008,Harborview Commerce,I1006,Security Camera Kit,North,17,330.0,15,4768.5,3558.52
+1484,50484,2025-03-03,C1003,Blue Orchard Retail,I1005,A4 Label Pack,North,2,18.75,5,35.62,28.22
+1605,50605,2026-01-24,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,North,22,32.4,5,677.16,460.76
+1933,50933,2026-08-01,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,West,19,285.0,5,5144.25,3625.01
+1882,50882,2026-02-28,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,East,19,510.0,10,8721.0,6103.81
+1500,50500,2025-06-26,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,South,9,175.0,10,1417.5,950.32
+1534,50534,2026-07-12,C1007,Brightline Distributors,I1003,Wireless Barcode Scanner,East,13,95.5,10,1117.35,670.83
+1877,50877,2026-10-15,C1004,Summit Valley Traders,I1001,Ergonomic Desk Chair,South,23,285.0,10,5899.5,3649.98
+1421,50421,2026-11-18,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,East,20,510.0,15,8670.0,6199.51
+1088,50088,2026-04-18,C1003,Blue Orchard Retail,I1001,Ergonomic Desk Chair,East,13,285.0,10,3334.5,2024.54
+1955,50955,2025-09-29,C1003,Blue Orchard Retail,I1008,Heavy-Duty Storage Bin,North,16,48.9,5,743.28,531.28
+1875,50875,2025-07-18,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,North,15,640.0,0,9600.0,7191.52
+1566,50566,2025-09-25,C1005,Silverbrook Wholesale,I1004,Thermal Receipt Printer,South,17,175.0,5,2826.25,2240.98
+1591,50591,2026-12-04,C1001,Northstar Supplies,I1005,A4 Label Pack,West,22,18.75,0,412.5,300.66
+1174,50174,2026-12-04,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,East,2,510.0,15,867.0,541.43
+1626,50626,2026-01-29,C1007,Brightline Distributors,I1010,Industrial Printer Paper,South,9,32.4,15,247.86,200.81
+1653,50653,2026-03-11,C1002,Evergreen Office Hub,I1004,Thermal Receipt Printer,Central,23,175.0,15,3421.25,2478.94
+1813,50813,2026-10-10,C1007,Brightline Distributors,I1001,Ergonomic Desk Chair,East,17,285.0,0,4845.0,3082.46
+1808,50808,2025-09-13,C1004,Summit Valley Traders,I1005,A4 Label Pack,East,3,18.75,15,47.81,33.64
+1160,50160,2025-12-27,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,Central,9,175.0,5,1496.25,1076.74
+1618,50618,2026-01-08,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,North,25,640.0,5,15200.0,8369.02
+1302,50302,2026-08-21,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,Central,16,285.0,10,4104.0,3328.79
+1942,50942,2026-02-04,C1008,Harborview Commerce,I1005,A4 Label Pack,South,17,18.75,15,270.94,149.88
+1351,50351,2026-11-20,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,East,5,175.0,5,831.25,550.01
+1778,50778,2025-06-21,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,North,13,32.4,5,400.14,221.04
+1175,50175,2025-05-06,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,South,21,640.0,0,13440.0,7575.54
+1428,50428,2026-05-12,C1003,Blue Orchard Retail,I1004,Thermal Receipt Printer,West,18,175.0,20,2520.0,1664.38
+1469,50469,2026-11-05,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,North,23,640.0,5,13984.0,10339.84
+1476,50476,2025-07-03,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,West,8,510.0,10,3672.0,2265.74
+1872,50872,2026-12-07,C1010,Aster Business Group,I1005,A4 Label Pack,West,20,18.75,10,337.5,209.29
+1113,50113,2025-01-13,C1010,Aster Business Group,I1005,A4 Label Pack,West,16,18.75,20,240.0,154.08
+1927,50927,2026-08-05,C1008,Harborview Commerce,I1006,Security Camera Kit,North,19,330.0,20,5016.0,4061.3
+1287,50287,2025-04-19,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,West,4,175.0,10,630.0,422.98
+1061,50061,2025-03-13,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,Central,13,330.0,10,3861.0,3102.68
+1582,50582,2026-10-04,C1004,Summit Valley Traders,I1004,Thermal Receipt Printer,East,10,175.0,5,1662.5,960.48
+1708,50708,2026-02-12,C1003,Blue Orchard Retail,I1002,Adjustable Standing Desk,South,15,640.0,5,9120.0,5262.93
+1032,50032,2025-02-25,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,West,24,285.0,10,6156.0,4716.48
+1130,50130,2026-11-18,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,East,14,95.5,20,1069.6,671.51
+1343,50343,2026-12-01,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,East,4,95.5,5,362.9,296.88
+1207,50207,2026-11-16,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,West,24,640.0,0,15360.0,10257.09
+1276,50276,2025-12-19,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,Central,6,510.0,5,2907.0,1938.41
+1367,50367,2026-11-02,C1006,Cedar & Pine Market,I1005,A4 Label Pack,West,24,18.75,20,360.0,242.79
+1647,50647,2026-09-26,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,Central,25,48.9,0,1222.5,710.24
+1198,50198,2026-10-11,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,Central,7,640.0,15,3808.0,2526.05
+1737,50737,2026-12-19,C1006,Cedar & Pine Market,I1006,Security Camera Kit,West,9,330.0,20,2376.0,1422.2
+1468,50468,2025-03-30,C1007,Brightline Distributors,I1002,Adjustable Standing Desk,West,20,640.0,0,12800.0,8108.91
+1139,50139,2026-01-28,C1004,Summit Valley Traders,I1010,Industrial Printer Paper,Central,24,32.4,5,738.72,578.63
+1382,50382,2025-08-01,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,West,3,95.5,10,257.85,153.13
+1396,50396,2025-10-10,C1007,Brightline Distributors,I1005,A4 Label Pack,West,3,18.75,10,50.62,31.28
+1182,50182,2025-08-15,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,Central,10,285.0,20,2280.0,1650.04
+1465,50465,2026-02-16,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,Central,20,510.0,5,9690.0,6055.44
+1624,50624,2026-03-20,C1010,Aster Business Group,I1008,Heavy-Duty Storage Bin,Central,25,48.9,5,1161.38,855.69
+1221,50221,2026-05-03,C1009,Golden Maple Stores,I1003,Wireless Barcode Scanner,,15,95.5,0,1432.5,1101.54
+1148,50148,2026-10-04,C1008,Harborview Commerce,I1009,Point-of-Sale Terminal,North,20,510.0,0,10200.0,6256.56
+1446,50446,2026-10-04,C1008,Harborview Commerce,I1001,Ergonomic Desk Chair,North,6,285.0,20,1368.0,921.02
+1641,50641,2025-09-28,C1003,Blue Orchard Retail,I1003,Wireless Barcode Scanner,Central,9,95.5,0,859.5,549.44
+1864,50864,2025-01-07,C1004,Summit Valley Traders,I1009,Point-of-Sale Terminal,East,20,510.0,5,9690.0,5457.49
+1972,50972,2025-05-14,C1001,Northstar Supplies,I1003,Wireless Barcode Scanner,North,10,95.5,0,955.0,642.88
+1599,50599,2025-10-25,C1006,Cedar & Pine Market,I1006,Security Camera Kit,West,24,330.0,0,7920.0,4559.14
+1482,50482,2026-02-24,C1001,Northstar Supplies,I1004,Thermal Receipt Printer,Central,12,175.0,0,2100.0,1694.21
+1075,50075,2025-04-20,C1007,Brightline Distributors,I1004,Thermal Receipt Printer,South,23,175.0,20,3220.0,1814.66
+1225,50225,2026-10-25,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,East,4,640.0,15,2176.0,1363.74
+1912,50912,2026-12-03,C1010,Aster Business Group,I1007,Portable Inventory Scanner,East,16,220.0,0,3520.0,2022.04
+1384,50384,2025-05-24,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,East,2,510.0,0,1020.0,681.37
+1204,50204,2026-02-09,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,North,7,285.0,10,1795.5,1445.8
+1890,50890,2025-05-27,C1002,Evergreen Office Hub,I1009,Point-of-Sale Terminal,South,7,510.0,0,3570.0,2406.29
+1422,50422,2026-08-25,C1002,Evergreen Office Hub,I1006,Security Camera Kit,East,15,330.0,5,4702.5,3619.56
+1755,50755,2025-05-10,C1003,Blue Orchard Retail,I1009,Point-of-Sale Terminal,South,1,510.0,0,510.0,371.87
+1242,50242,2025-04-12,C1006,Cedar & Pine Market,I1003,Wireless Barcode Scanner,South,2,95.5,10,171.9,137.12
+1100,50100,2026-08-30,C1005,Silverbrook Wholesale,I1006,Security Camera Kit,South,3,330.0,10,891.0,702.14
+1233,50233,2026-12-11,C1010,Aster Business Group,I1003,Wireless Barcode Scanner,West,2,95.5,15,162.35,105.26
+1956,50956,2025-07-02,C1008,Harborview Commerce,I1002,Adjustable Standing Desk,South,18,640.0,15,9792.0,5962.98
+1112,50112,2025-02-25,C1009,Golden Maple Stores,I1005,A4 Label Pack,South,21,18.75,20,315.0,181.98
+1797,50797,2026-06-16,C1002,Evergreen Office Hub,I1002,Adjustable Standing Desk,South,18,640.0,15,9792.0,5886.5
+1235,50235,2025-09-02,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,South,12,48.9,20,469.44,316.71
+1962,50962,2026-07-03,C1006,Cedar & Pine Market,I1006,Security Camera Kit,East,13,330.0,0,4290.0,3091.86
+1919,50919,2026-12-30,C1007,Brightline Distributors,I1007,Portable Inventory Scanner,West,14,220.0,5,2926.0,2132.68
+1693,50693,2026-11-09,C1005,Silverbrook Wholesale,I1002,Adjustable Standing Desk,South,15,640.0,20,7680.0,6022.44
+1765,50765,2026-09-20,C1005,Silverbrook Wholesale,I1005,A4 Label Pack,Central,9,18.75,15,143.44,86.17
+1203,50203,2025-04-24,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,West,17,32.4,10,495.72,278.72
+1429,50429,2026-05-19,C1007,Brightline Distributors,I1008,Heavy-Duty Storage Bin,West,6,48.9,0,293.4,206.16
+1333,50333,2026-09-13,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,Central,16,220.0,5,3344.0,2527.07
+1593,50593,2026-09-25,C1002,Evergreen Office Hub,I1005,A4 Label Pack,North,4,18.75,20,60.0,36.22
+1606,50606,2026-05-15,C1002,Evergreen Office Hub,I1007,Portable Inventory Scanner,West,2,220.0,0,440.0,273.08
+1455,50455,2025-06-18,C1008,Harborview Commerce,I1006,Security Camera Kit,South,21,330.0,5,6583.5,5256.08
+1738,50738,2025-05-15,C1010,Aster Business Group,I1004,Thermal Receipt Printer,North,24,175.0,10,3780.0,2899.65
+1240,50240,2025-08-16,C1008,Harborview Commerce,I1006,Security Camera Kit,North,14,330.0,0,4620.0,3035.54
+1916,50916,2026-08-20,C1001,Northstar Supplies,I1010,Industrial Printer Paper,Central,13,32.4,5,400.14,312.18
+1072,50072,2025-08-19,C1004,Summit Valley Traders,I1003,Wireless Barcode Scanner,North,2,95.5,5,181.45,148.0
+1118,50118,2026-09-28,C1001,Northstar Supplies,I1010,Industrial Printer Paper,North,25,32.4,5,769.5,553.19
+1527,50527,2025-04-06,C1006,Cedar & Pine Market,I1010,Industrial Printer Paper,Central,16,32.4,0,518.4,345.49
+1496,50496,2026-02-15,C1006,Cedar & Pine Market,I1002,Adjustable Standing Desk,Central,19,640.0,10,10944.0,8730.09
+1029,50029,2025-09-01,C1005,Silverbrook Wholesale,I1008,Heavy-Duty Storage Bin,South,18,48.9,5,836.19,623.22
+1804,50804,2025-02-05,C1005,Silverbrook Wholesale,I1010,Industrial Printer Paper,North,17,32.4,5,523.26,428.14
+1161,50161,2026-10-05,C1001,Northstar Supplies,I1005,A4 Label Pack,West,2,18.75,10,33.75,25.24
+1180,50180,2025-01-17,C1003,Blue Orchard Retail,I1005,A4 Label Pack,North,5,18.75,15,79.69,55.15
+1550,50550,2025-08-22,C1003,Blue Orchard Retail,I1005,A4 Label Pack,West,25,18.75,10,421.88,262.72
+1947,50947,2025-01-11,C1001,Northstar Supplies,I1002,Adjustable Standing Desk,North,14,640.0,0,8960.0,6198.72
+1053,50053,2025-04-25,C1002,Evergreen Office Hub,I1003,Wireless Barcode Scanner,Central,2,95.5,10,171.9,121.58
+1758,50758,2026-10-14,C1010,Aster Business Group,I1007,Portable Inventory Scanner,Central,21,220.0,10,4158.0,3307.31
+1106,50106,2026-12-10,C1004,Summit Valley Traders,I1005,A4 Label Pack,Central,12,18.75,20,180.0,125.9
+1933,50933,2026-08-01,C1005,Silverbrook Wholesale,I1001,Ergonomic Desk Chair,West,19,285.0,5,5144.25,3625.01
+1464,50464,2025-03-03,C1007,Brightline Distributors,I1009,Point-of-Sale Terminal,East,21,510.0,15,9103.5,6048.05
+1776,50776,2026-07-17,C1009,Golden Maple Stores,I1002,Adjustable Standing Desk,East,16,640.0,10,9216.0,5563.29
+1911,50911,2025-04-10,C1008,Harborview Commerce,I1003,Wireless Barcode Scanner,East,13,95.5,0,1241.5,883.36
+1824,50824,2025-03-29,C1002,Evergreen Office Hub,I1001,Ergonomic Desk Chair,South,20,285.0,5,5415.0,4248.41
+1631,50631,2026-07-01,C1005,Silverbrook Wholesale,I1007,Portable Inventory Scanner,North,17,220.0,0,3740.0,2082.52
+1342,50342,2026-10-19,C1007,Brightline Distributors,I1006,Security Camera Kit,West,15,330.0,15,4207.5,2740.87
+1257,50257,2026-03-27,C1007,Brightline Distributors,I1006,Security Camera Kit,South,16,330.0,20,4224.0,2742.15
+1445,50445,2026-08-15,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,West,11,32.4,0,356.4,200.44
+1214,50214,2025-07-22,C1003,Blue Orchard Retail,I1010,Industrial Printer Paper,South,25,32.4,0,810.0,484.24
+1291,50291,2026-02-07,C1009,Golden Maple Stores,I1008,Heavy-Duty Storage Bin,South,7,48.9,10,308.07,173.49
+1372,50372,2025-01-17,C1001,Northstar Supplies,I1009,Point-of-Sale Terminal,Central,14,510.0,0,7140.0,3959.24
+1660,50660,2026-11-08,C1001,Northstar Supplies,I1008,Heavy-Duty Storage Bin,South,18,48.9,5,836.19,490.7
+1055,50055,2025-02-10,C1006,Cedar & Pine Market,I1004,Thermal Receipt Printer,South,22,175.0,0,3850.0,2485.15
+1044,50044,2025-11-18,C1004,Summit Valley Traders,I1005,A4 Label Pack,West,5,18.75,10,84.38,56.83
+1944,50944,2026-06-29,C1006,Cedar & Pine Market,I1007,Portable Inventory Scanner,Central,21,220.0,10,4158.0,2662.95
+1686,50686,2026-05-09,C1010,Aster Business Group,I1001,Ergonomic Desk Chair,Central,5,285.0,20,1140.0,677.97
+1163,50163,2026-07-07,C1006,Cedar & Pine Market,I1009,Point-of-Sale Terminal,Central,9,510.0,5,4360.5,2700.81
