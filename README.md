@@ -30,6 +30,17 @@ The workflow covers data generation, data cleaning, analysis, dashboard reportin
 | Application Interface | Streamlit |
 | Version Control | Git, GitHub |
 
+## Application Screenshots
+
+### Power BI Sales Analytics Dashboard
+
+![Power BI Dashboard](screenshots/power-bi-dashboard.png)
+
+### Gemini AI Sales Assistant
+
+![AI Assistant](screenshots/ai-assistant.png)
+
+
 ## Project Workflow
 
 1. Generate synthetic SAP Business One-style sales data.
